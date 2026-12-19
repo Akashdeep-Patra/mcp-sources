@@ -177,7 +177,13 @@ Latest metrics (local):
 - Load (concurrency 20, 300 per source): 0 errors for SQLite, mocked GitHub, mocked Notion, and mixed; SQLite 3628 req/s (p95 8.06 ms); mixed 4285 req/s (p95 13.43 ms).
 - Integration: 10 tests pass against live GitHub, Notion, and SQLite over the real stdio server.
 
-CI runs lint, unit, performance, load, and coverage on every push and pull request, plus a live integration job when tokens are configured.
+The testing workflow runs on every push, every pull request, and on manual dispatch. It has four jobs:
+- `test`: lint and unit tests with coverage on Ubuntu, macOS, and Windows.
+- `performance`: latency benchmarks with thresholds.
+- `integration`: live tests against real APIs when tokens are configured.
+- `build`: builds the wheel and sdist.
+
+The publish workflow runs on a `v*` tag push or manual dispatch. You can pick `patch`, `minor`, or `major`, or set an exact version. It has a `dry_run` option. It runs tests, checks that `pyproject.toml` matches the tag, builds the wheel and sdist, writes `SHA256SUMS`, creates the tag, and publishes a GitHub Release with all files. It also tries PyPI with trusted publishing when the `pypi` environment is configured.
 
 ---
 
@@ -229,7 +235,7 @@ mcp-sources/
 ├── scripts/               # benchmark.py, load_test.py
 ├── docs/                  # brand assets, diagrams, testing guide
 ├── reports/               # generated performance and load reports
-└── .github/workflows/     # CI
+└── .github/workflows/     # testing (ci.yml) and publish (release.yml)
 ```
 
 </details>
