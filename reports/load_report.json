@@ -1,0 +1,62 @@
+[
+  {
+    "source": "sqlite",
+    "total": 300,
+    "concurrency": 20,
+    "errors": 0,
+    "error_rate": 0.0,
+    "elapsed_s": 0.0827,
+    "rps": 3627.95,
+    "mean_ms": 5.11,
+    "min_ms": 2.18,
+    "max_ms": 10.07,
+    "p50_ms": 4.8,
+    "p95_ms": 8.06,
+    "p99_ms": 9.54
+  },
+  {
+    "source": "github (mocked)",
+    "total": 300,
+    "concurrency": 20,
+    "errors": 0,
+    "error_rate": 0.0,
+    "elapsed_s": 0.0415,
+    "rps": 7229.69,
+    "mean_ms": 0.13,
+    "min_ms": 0.12,
+    "max_ms": 0.46,
+    "p50_ms": 0.13,
+    "p95_ms": 0.18,
+    "p99_ms": 0.19
+  },
+  {
+    "source": "notion (mocked)",
+    "total": 300,
+    "concurrency": 20,
+    "errors": 0,
+    "error_rate": 0.0,
+    "elapsed_s": 0.0381,
+    "rps": 7876.32,
+    "mean_ms": 0.12,
+    "min_ms": 0.11,
+    "max_ms": 0.44,
+    "p50_ms": 0.12,
+    "p95_ms": 0.17,
+    "p99_ms": 0.18
+  },
+  {
+    "source": "mixed",
+    "total": 300,
+    "concurrency": 20,
+    "errors": 0,
+    "error_rate": 0.0,
+    "elapsed_s": 0.07,
+    "rps": 4284.52,
+    "mean_ms": 3.97,
+    "min_ms": 0.13,
+    "max_ms": 20.34,
+    "p50_ms": 0.17,
+    "p95_ms": 13.43,
+    "p99_ms": 17.82
+  }
+]
