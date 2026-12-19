@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 840" width="1500" height="840">
+  <rect width="1500" height="840" rx="26" fill="#0b1120"/>
+  <rect width="1500" height="64" rx="26" fill="#111827"/>
+  <rect y="40" width="1500" height="24" fill="#111827"/>
+  <circle cx="42" cy="32" r="9" fill="#f87171"/>
+  <circle cx="72" cy="32" r="9" fill="#fbbf24"/>
+  <circle cx="102" cy="32" r="9" fill="#34d399"/>
+  <text x="750" y="39" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="18" fill="#94a3b8">mcp-sources — MCP server over stdio</text>
+
+  <g font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="23">
+    <text x="48" y="120" fill="#4ade80">$</text>
+    <text x="82" y="120" fill="#e2e8f0">.venv/bin/python -m mcp_sources.server</text>
+
+    <text x="48" y="170" fill="#64748b"># tools/list (11 tools)</text>
+
+    <text x="48" y="212" fill="#5eead4">github_list_repos</text>
+    <text x="330" y="212" fill="#5eead4">github_get_file</text>
+    <text x="590" y="212" fill="#5eead4">github_list_issues</text>
+    <text x="880" y="212" fill="#5eead4">github_create_issue</text>
+
+    <text x="48" y="252" fill="#5eead4">notion_search</text>
+    <text x="330" y="252" fill="#5eead4">notion_get_page</text>
+    <text x="590" y="252" fill="#5eead4">notion_create_page</text>
+
+    <text x="48" y="292" fill="#5eead4">sqlite_list_tables</text>
+    <text x="330" y="292" fill="#5eead4">sqlite_query</text>
+    <text x="590" y="292" fill="#5eead4">sqlite_execute</text>
+    <text x="880" y="292" fill="#5eead4">sources_status</text>
+
+    <text x="48" y="356" fill="#64748b"># sources_status</text>
+    <text x="48" y="398" fill="#a7f3d0">{"github": true, "notion": true, "sqlite": true}</text>
+
+    <text x="48" y="462" fill="#64748b"># sqlite_query  "DROP TABLE x"</text>
+    <text x="48" y="504" fill="#fca5a5">isError: true  -&gt;  sqlite: query only allows SELECT statements</text>
+
+    <text x="48" y="568" fill="#64748b"># notion_search  (NOTION_TOKEN unset)</text>
+    <text x="48" y="610" fill="#fca5a5">isError: true  -&gt;  notion: NOTION_TOKEN is not set</text>
+    <text x="48" y="652" fill="#a7f3d0">github_list_repos  -&gt;  ok (other sources still answer)</text>
+    <text x="48" y="694" fill="#a7f3d0">sqlite_list_tables -&gt;  ok (other sources still answer)</text>
+
+    <text x="48" y="758" fill="#4ade80">✓</text>
+    <text x="84" y="758" fill="#94a3b8">per-source isolation verified over real stdio</text>
+  </g>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#14b8a6"/>
+      <stop offset="0.55" stop-color="#0f766e"/>
+      <stop offset="1" stop-color="#064e3b"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.42" r="0.62">
+      <stop offset="0" stop-color="#5eead4" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#5eead4" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <circle cx="512" cy="512" r="512" fill="url(#bg)"/>
+  <circle cx="512" cy="512" r="512" fill="url(#glow)"/>
+  <circle cx="512" cy="512" r="452" fill="none" stroke="#ffffff" stroke-width="6" opacity="0.12"/>
+
+  <!-- Links from hub to three sources -->
+  <g stroke="#ffffff" stroke-width="16" stroke-linecap="round" opacity="0.92">
+    <line x1="512" y1="512" x2="512" y2="216"/>
+    <line x1="512" y1="512" x2="258" y2="660"/>
+    <line x1="512" y1="512" x2="766" y2="660"/>
+  </g>
+
+  <!-- Source nodes -->
+  <circle cx="512" cy="216" r="82" fill="#ffffff"/>
+  <circle cx="258" cy="660" r="82" fill="#ffffff"/>
+  <circle cx="766" cy="660" r="82" fill="#ffffff"/>
+
+  <!-- Central hub -->
+  <circle cx="512" cy="512" r="126" fill="#042f2e"/>
+  <circle cx="512" cy="512" r="96" fill="#ffffff"/>
+  <circle cx="512" cy="512" r="44" fill="#0f766e"/>
+  <circle cx="512" cy="512" r="16" fill="#5eead4"/>
+
+  <!-- Top node glyph: code / repo -->
+  <g fill="none" stroke="#0f766e" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M492 196 L466 216 L492 236"/>
+    <path d="M532 196 L558 216 L532 236"/>
+    <line x1="526" y1="190" x2="498" y2="242" stroke-width="9"/>
+  </g>
+
+  <!-- Bottom-left node glyph: document / notes -->
+  <g fill="none" stroke="#0f766e" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="228" y="632" width="60" height="56" rx="8"/>
+    <line x1="242" y1="650" x2="274" y2="650"/>
+    <line x1="242" y1="664" x2="268" y2="664"/>
+    <line x1="242" y1="678" x2="260" y2="678"/>
+  </g>
+
+  <!-- Bottom-right node glyph: database -->
+  <g fill="none" stroke="#0f766e" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="766" cy="640" rx="40" ry="14"/>
+    <path d="M726 640 L726 682 C726 690 744 696 766 696 C788 696 806 690 806 682 L806 640"/>
+    <path d="M726 662 C726 670 744 676 766 676 C788 676 806 670 806 662"/>
+  </g>
+</svg>

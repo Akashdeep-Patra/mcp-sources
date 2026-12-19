@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 720" width="1600" height="720">
+  <rect width="1600" height="720" fill="#f8fafc"/>
+  <text x="60" y="78" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="42" font-weight="800" fill="#042f2e">Performance &amp; load</text>
+  <text x="60" y="116" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="22" font-weight="500" fill="#64748b">Local run · Python 3.12 · MCP SDK 2.4 · GitHub and Notion HTTP mocked</text>
+
+  <!-- Left panel: latency -->
+  <rect x="60" y="152" width="700" height="464" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="3"/>
+  <text x="100" y="208" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#042f2e">Latency p95 (ms)</text>
+  <text x="100" y="238" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="17" fill="#94a3b8">200 iterations each</text>
+
+  <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="19" fill="#334155">
+    <text x="100" y="316">SQLite query</text>
+    <rect x="290" y="292" width="400" height="34" rx="9" fill="#ccfbf1"/>
+    <rect x="290" y="292" width="360" height="34" rx="9" fill="#14b8a6"/>
+    <text x="666" y="316" font-weight="700" fill="#0f766e">1.08</text>
+
+    <text x="100" y="402">MCP tool call</text>
+    <rect x="290" y="378" width="400" height="34" rx="9" fill="#ccfbf1"/>
+    <rect x="290" y="378" width="363" height="34" rx="9" fill="#0f766e"/>
+    <text x="666" y="402" font-weight="700" fill="#0f766e">1.09</text>
+
+    <text x="100" y="488">GitHub (mocked)</text>
+    <rect x="290" y="464" width="400" height="34" rx="9" fill="#ccfbf1"/>
+    <rect x="290" y="464" width="63" height="34" rx="9" fill="#5eead4"/>
+    <text x="666" y="488" font-weight="700" fill="#0f766e">0.19</text>
+  </g>
+
+  <!-- Right panel: throughput -->
+  <rect x="820" y="152" width="720" height="464" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="3"/>
+  <text x="860" y="208" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#042f2e">Load throughput (req/s)</text>
+  <text x="860" y="238" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="17" fill="#94a3b8">Concurrency 20 · 300 requests per source · 0 errors</text>
+
+  <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="19" fill="#334155">
+    <text x="860" y="316">SQLite</text>
+    <rect x="1010" y="292" width="420" height="34" rx="9" fill="#ccfbf1"/>
+    <rect x="1010" y="292" width="189" height="34" rx="9" fill="#0f766e"/>
+    <text x="1436" y="316" font-weight="700" fill="#0f766e">3628</text>
+
+    <text x="860" y="366">GitHub (mocked)</text>
+    <rect x="1010" y="342" width="420" height="34" rx="9" fill="#ccfbf1"/>
+    <rect x="1010" y="342" width="377" height="34" rx="9" fill="#14b8a6"/>
+    <text x="1436" y="366" font-weight="700" fill="#0f766e">7230</text>
+
+    <text x="860" y="416">Notion (mocked)</text>
+    <rect x="1010" y="392" width="420" height="34" rx="9" fill="#ccfbf1"/>
+    <rect x="1010" y="392" width="411" height="34" rx="9" fill="#14b8a6"/>
+    <text x="1436" y="416" font-weight="700" fill="#0f766e">7876</text>
+
+    <text x="860" y="466">Mixed</text>
+    <rect x="1010" y="442" width="420" height="34" rx="9" fill="#ccfbf1"/>
+    <rect x="1010" y="442" width="224" height="34" rx="9" fill="#0f766e"/>
+    <text x="1436" y="466" font-weight="700" fill="#0f766e">4285</text>
+  </g>
+
+  <text x="60" y="668" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="18" fill="#64748b">Generated from reports/performance_report.json and reports/load_report.json</text>
+</svg>
