@@ -1,66 +1,69 @@
 {
   "version": "1.0",
-  "generated_at": "2026-12-19T08:47:00Z",
+  "generated_at": "2026-12-20T19:06:52Z",
   "root": "/Users/akashdeep/Desktop/code/mcp-sources",
   "nodes": [
     {
-      "id": "doc:.cursor/rules/icm-agent-memory.mdc:10:commands",
+      "id": "doc:.cursor/rules/mcp-sources.mdc:10:commands",
       "label": "Commands",
       "kind": "heading",
-      "file": ".cursor/rules/icm-agent-memory.mdc",
+      "file": ".cursor/rules/mcp-sources.mdc",
       "line": 10,
       "language": "markdown",
-      "community": "community-13",
       "source": "EXTRACTED"
     },
     {
-      "id": "doc:.cursor/rules/icm-agent-memory.mdc:25:guardrails",
+      "id": "doc:.cursor/rules/mcp-sources.mdc:25:guardrails",
       "label": "Guardrails",
       "kind": "heading",
-      "file": ".cursor/rules/icm-agent-memory.mdc",
+      "file": ".cursor/rules/mcp-sources.mdc",
       "line": 25,
       "language": "markdown",
-      "community": "community-13",
       "source": "EXTRACTED"
     },
     {
-      "id": "doc:.cursor/rules/icm-agent-memory.mdc:6:icm-agent-memory",
-      "label": "icm-agent-memory",
+      "id": "doc:.cursor/rules/mcp-sources.mdc:6:mcp-sources",
+      "label": "mcp-sources",
       "kind": "heading",
-      "file": ".cursor/rules/icm-agent-memory.mdc",
+      "file": ".cursor/rules/mcp-sources.mdc",
       "line": 6,
       "language": "markdown",
-      "community": "community-13",
       "source": "EXTRACTED"
     },
     {
-      "id": "doc:AGENTS.md:1:icm-agent-memory---agent-instructions",
-      "label": "icm-agent-memory - agent instructions",
+      "id": "doc:AGENTS.md:1:mcp-sources---agent-instructions",
+      "label": "mcp-sources - agent instructions",
       "kind": "heading",
       "file": "AGENTS.md",
       "line": 1,
       "language": "markdown",
-      "community": "community-15",
       "source": "EXTRACTED"
     },
     {
-      "id": "doc:CLAUDE.md:17:skill",
-      "label": "Skill",
+      "id": "doc:CLAUDE.md:17:project-commands",
+      "label": "Project commands",
       "kind": "heading",
       "file": "CLAUDE.md",
       "line": 17,
       "language": "markdown",
-      "community": "community-14",
       "source": "EXTRACTED"
     },
     {
-      "id": "doc:CLAUDE.md:1:icm-agent-memory",
-      "label": "icm-agent-memory",
+      "id": "doc:CLAUDE.md:1:mcp-sources",
+      "label": "mcp-sources",
       "kind": "heading",
       "file": "CLAUDE.md",
       "line": 1,
       "language": "markdown",
-      "community": "community-14",
+      "source": "EXTRACTED"
+    },
+    {
+      "id": "doc:CLAUDE.md:28:skill",
+      "label": "Skill",
+      "kind": "heading",
+      "file": "CLAUDE.md",
+      "line": 28,
+      "language": "markdown",
       "source": "EXTRACTED"
     },
     {
@@ -70,17 +73,24 @@
       "file": "CLAUDE.md",
       "line": 5,
       "language": "markdown",
-      "community": "community-14",
       "source": "EXTRACTED"
     },
     {
-      "id": "doc:GEMINI.md:1:icm-agent-memory",
-      "label": "icm-agent-memory",
+      "id": "doc:GEMINI.md:14:project-commands",
+      "label": "Project commands",
+      "kind": "heading",
+      "file": "GEMINI.md",
+      "line": 14,
+      "language": "markdown",
+      "source": "EXTRACTED"
+    },
+    {
+      "id": "doc:GEMINI.md:1:mcp-sources",
+      "label": "mcp-sources",
       "kind": "heading",
       "file": "GEMINI.md",
       "line": 1,
       "language": "markdown",
-      "community": "community-16",
       "source": "EXTRACTED"
     },
     {
@@ -90,7 +100,6 @@
       "file": "HARNESSES.md",
       "line": 108,
       "language": "markdown",
-      "community": "community-3",
       "source": "EXTRACTED"
     },
     {
@@ -100,7 +109,6 @@
       "file": "HARNESSES.md",
       "line": 117,
       "language": "markdown",
-      "community": "community-3",
       "source": "EXTRACTED"
     },
     {
@@ -110,17 +118,15 @@
       "file": "HARNESSES.md",
       "line": 17,
       "language": "markdown",
-      "community": "community-3",
       "source": "EXTRACTED"
     },
     {
-      "id": "doc:HARNESSES.md:1:using-icm-agent-memory-with-different-agent-harnesses",
-      "label": "Using icm-agent-memory with different agent harnesses",
+      "id": "doc:HARNESSES.md:1:using-mcp-sources-with-different-agent-harnesses",
+      "label": "Using mcp-sources with different agent harnesses",
       "kind": "heading",
       "file": "HARNESSES.md",
       "line": 1,
       "language": "markdown",
-      "community": "community-3",
       "source": "EXTRACTED"
     },
     {
@@ -130,7 +136,6 @@
       "file": "HARNESSES.md",
       "line": 26,
       "language": "markdown",
-      "community": "community-3",
       "source": "EXTRACTED"
     },
     {
@@ -140,7 +145,6 @@
       "file": "HARNESSES.md",
       "line": 43,
       "language": "markdown",
-      "community": "community-3",
       "source": "EXTRACTED"
     },
     {
@@ -150,7 +154,6 @@
       "file": "HARNESSES.md",
       "line": 52,
       "language": "markdown",
-      "community": "community-3",
       "source": "EXTRACTED"
     },
     {
@@ -160,7 +163,6 @@
       "file": "HARNESSES.md",
       "line": 59,
       "language": "markdown",
-      "community": "community-3",
       "source": "EXTRACTED"
     },
     {
@@ -170,7 +172,6 @@
       "file": "HARNESSES.md",
       "line": 66,
       "language": "markdown",
-      "community": "community-3",
       "source": "EXTRACTED"
     },
     {
@@ -180,7 +181,6 @@
       "file": "HARNESSES.md",
       "line": 72,
       "language": "markdown",
-      "community": "community-3",
       "source": "EXTRACTED"
     },
     {
@@ -190,7 +190,6 @@
       "file": "HARNESSES.md",
       "line": 7,
       "language": "markdown",
-      "community": "community-3",
       "source": "EXTRACTED"
     },
     {
@@ -200,7 +199,6 @@
       "file": "HARNESSES.md",
       "line": 80,
       "language": "markdown",
-      "community": "community-3",
       "source": "EXTRACTED"
     },
     {
@@ -210,47 +208,33 @@
       "file": "HARNESSES.md",
       "line": 92,
       "language": "markdown",
-      "community": "community-3",
       "source": "EXTRACTED"
     },
     {
-      "id": "doc:ICM_RULES.md:1:icm-agent-memory-canonical-agent-rules",
-      "label": "icm-agent-memory canonical agent rules",
+      "id": "doc:ICM_RULES.md:1:mcp-sources-canonical-agent-rules",
+      "label": "mcp-sources canonical agent rules",
       "kind": "heading",
       "file": "ICM_RULES.md",
       "line": 1,
       "language": "markdown",
-      "community": "community-8",
       "source": "EXTRACTED"
     },
     {
-      "id": "doc:ICM_RULES.md:35:guardrails",
-      "label": "Guardrails",
+      "id": "doc:ICM_RULES.md:35:project-commands",
+      "label": "Project commands",
       "kind": "heading",
       "file": "ICM_RULES.md",
       "line": 35,
       "language": "markdown",
-      "community": "community-8",
       "source": "EXTRACTED"
     },
     {
-      "id": "doc:ICM_RULES.md:46:icm-stages",
-      "label": "ICM stages",
-      "kind": "heading",
-      "file": "ICM_RULES.md",
-      "line": 46,
-      "language": "markdown",
-      "community": "community-8",
-      "source": "EXTRACTED"
-    },
-    {
-      "id": "doc:ICM_RULES.md:54:design-limits-and-current-behavior",
-      "label": "Design limits and current behavior",
+      "id": "doc:ICM_RULES.md:54:guardrails",
+      "label": "Guardrails",
       "kind": "heading",
       "file": "ICM_RULES.md",
       "line": 54,
       "language": "markdown",
-      "community": "community-8",
       "source": "EXTRACTED"
     },
     {
@@ -260,157 +244,285 @@
       "file": "ICM_RULES.md",
       "line": 5,
       "language": "markdown",
-      "community": "community-8",
       "source": "EXTRACTED"
     },
     {
-      "id": "doc:ICM_RULES.md:67:files",
-      "label": "Files",
+      "id": "doc:ICM_RULES.md:67:icm-stages",
+      "label": "ICM stages",
       "kind": "heading",
       "file": "ICM_RULES.md",
       "line": 67,
       "language": "markdown",
-      "community": "community-8",
       "source": "EXTRACTED"
     },
     {
-      "id": "doc:README.md:116:known-limits",
-      "label": "Known limits",
+      "id": "doc:ICM_RULES.md:75:design-limits-and-current-behavior",
+      "label": "Design limits and current behavior",
       "kind": "heading",
-      "file": "README.md",
-      "line": 116,
+      "file": "ICM_RULES.md",
+      "line": 75,
       "language": "markdown",
-      "community": "community-2",
       "source": "EXTRACTED"
     },
     {
-      "id": "doc:README.md:11:architecture",
-      "label": "Architecture",
+      "id": "doc:ICM_RULES.md:87:files",
+      "label": "Files",
       "kind": "heading",
-      "file": "README.md",
-      "line": 11,
+      "file": "ICM_RULES.md",
+      "line": 87,
       "language": "markdown",
-      "community": "community-2",
       "source": "EXTRACTED"
     },
     {
-      "id": "doc:README.md:124:comparison-with-production-mcp-servers",
-      "label": "Comparison with production MCP servers",
-      "kind": "heading",
-      "file": "README.md",
-      "line": 124,
-      "language": "markdown",
-      "community": "community-2",
-      "source": "EXTRACTED"
-    },
-    {
-      "id": "doc:README.md:136:resume-summary",
-      "label": "Resume summary",
-      "kind": "heading",
-      "file": "README.md",
-      "line": 136,
-      "language": "markdown",
-      "community": "community-2",
-      "source": "EXTRACTED"
-    },
-    {
-      "id": "doc:README.md:1:mcp-sources",
-      "label": "mcp-sources",
-      "kind": "heading",
-      "file": "README.md",
-      "line": 1,
-      "language": "markdown",
-      "community": "community-2",
-      "source": "EXTRACTED"
-    },
-    {
-      "id": "doc:README.md:32:tools",
+      "id": "doc:README.md:109:tools",
       "label": "Tools",
       "kind": "heading",
       "file": "README.md",
-      "line": 32,
+      "line": 109,
       "language": "markdown",
-      "community": "community-2",
       "source": "EXTRACTED"
     },
     {
-      "id": "doc:README.md:62:auth-per-source",
+      "id": "doc:README.md:145:auth-per-source",
       "label": "Auth per source",
       "kind": "heading",
       "file": "README.md",
-      "line": 62,
+      "line": 145,
       "language": "markdown",
-      "community": "community-2",
       "source": "EXTRACTED"
     },
     {
-      "id": "doc:README.md:64:github",
+      "id": "doc:README.md:147:github",
       "label": "GitHub",
       "kind": "heading",
       "file": "README.md",
-      "line": 64,
+      "line": 147,
       "language": "markdown",
-      "community": "community-2",
       "source": "EXTRACTED"
     },
     {
-      "id": "doc:README.md:67:notion",
+      "id": "doc:README.md:150:notion",
       "label": "Notion",
       "kind": "heading",
       "file": "README.md",
-      "line": 67,
+      "line": 150,
       "language": "markdown",
-      "community": "community-2",
       "source": "EXTRACTED"
     },
     {
-      "id": "doc:README.md:70:sqlite",
+      "id": "doc:README.md:153:sqlite",
       "label": "SQLite",
       "kind": "heading",
       "file": "README.md",
-      "line": 70,
+      "line": 153,
       "language": "markdown",
-      "community": "community-2",
       "source": "EXTRACTED"
     },
     {
-      "id": "doc:README.md:73:setup",
-      "label": "Setup",
-      "kind": "heading",
-      "file": "README.md",
-      "line": 73,
-      "language": "markdown",
-      "community": "community-2",
-      "source": "EXTRACTED"
-    },
-    {
-      "id": "doc:README.md:7:problem",
-      "label": "Problem",
-      "kind": "heading",
-      "file": "README.md",
-      "line": 7,
-      "language": "markdown",
-      "community": "community-2",
-      "source": "EXTRACTED"
-    },
-    {
-      "id": "doc:README.md:82:run",
-      "label": "Run",
-      "kind": "heading",
-      "file": "README.md",
-      "line": 82,
-      "language": "markdown",
-      "community": "community-2",
-      "source": "EXTRACTED"
-    },
-    {
-      "id": "doc:README.md:92:testing",
+      "id": "doc:README.md:158:testing",
       "label": "Testing",
       "kind": "heading",
       "file": "README.md",
-      "line": 92,
+      "line": 158,
       "language": "markdown",
-      "community": "community-2",
+      "source": "EXTRACTED"
+    },
+    {
+      "id": "doc:README.md:190:under-the-hood",
+      "label": "Under the hood",
+      "kind": "heading",
+      "file": "README.md",
+      "line": 190,
+      "language": "markdown",
+      "source": "EXTRACTED"
+    },
+    {
+      "id": "doc:README.md:245:known-limits",
+      "label": "Known limits",
+      "kind": "heading",
+      "file": "README.md",
+      "line": 245,
+      "language": "markdown",
+      "source": "EXTRACTED"
+    },
+    {
+      "id": "doc:README.md:256:project-docs",
+      "label": "Project docs",
+      "kind": "heading",
+      "file": "README.md",
+      "line": 256,
+      "language": "markdown",
+      "source": "EXTRACTED"
+    },
+    {
+      "id": "doc:README.md:270:license",
+      "label": "License",
+      "kind": "heading",
+      "file": "README.md",
+      "line": 270,
+      "language": "markdown",
+      "source": "EXTRACTED"
+    },
+    {
+      "id": "doc:README.md:29:why-mcp-sources",
+      "label": "Why mcp-sources",
+      "kind": "heading",
+      "file": "README.md",
+      "line": 29,
+      "language": "markdown",
+      "source": "EXTRACTED"
+    },
+    {
+      "id": "doc:README.md:37:what-it-does",
+      "label": "What it does",
+      "kind": "heading",
+      "file": "README.md",
+      "line": 37,
+      "language": "markdown",
+      "source": "EXTRACTED"
+    },
+    {
+      "id": "doc:README.md:52:architecture",
+      "label": "Architecture",
+      "kind": "heading",
+      "file": "README.md",
+      "line": 52,
+      "language": "markdown",
+      "source": "EXTRACTED"
+    },
+    {
+      "id": "doc:README.md:58:performance-and-load",
+      "label": "Performance and load",
+      "kind": "heading",
+      "file": "README.md",
+      "line": 58,
+      "language": "markdown",
+      "source": "EXTRACTED"
+    },
+    {
+      "id": "doc:README.md:66:quick-start",
+      "label": "Quick start",
+      "kind": "heading",
+      "file": "README.md",
+      "line": 66,
+      "language": "markdown",
+      "source": "EXTRACTED"
+    },
+    {
+      "id": "doc:RELEASING.md:1:releasing-mcp-sources",
+      "label": "Releasing mcp-sources",
+      "kind": "heading",
+      "file": "RELEASING.md",
+      "line": 1,
+      "language": "markdown",
+      "source": "EXTRACTED"
+    },
+    {
+      "id": "doc:RELEASING.md:30:before-a-release",
+      "label": "Before a release",
+      "kind": "heading",
+      "file": "RELEASING.md",
+      "line": 30,
+      "language": "markdown",
+      "source": "EXTRACTED"
+    },
+    {
+      "id": "doc:RELEASING.md:34:other-release-trigger-tag-push",
+      "label": "Other release trigger: tag push",
+      "kind": "heading",
+      "file": "RELEASING.md",
+      "line": 34,
+      "language": "markdown",
+      "source": "EXTRACTED"
+    },
+    {
+      "id": "doc:RELEASING.md:45:re-running-and-updating-a-release",
+      "label": "Re-running and updating a release",
+      "kind": "heading",
+      "file": "RELEASING.md",
+      "line": 45,
+      "language": "markdown",
+      "source": "EXTRACTED"
+    },
+    {
+      "id": "doc:RELEASING.md:51:dry-run",
+      "label": "Dry run",
+      "kind": "heading",
+      "file": "RELEASING.md",
+      "line": 51,
+      "language": "markdown",
+      "source": "EXTRACTED"
+    },
+    {
+      "id": "doc:RELEASING.md:5:one-click-release-recommended",
+      "label": "One-click release (recommended)",
+      "kind": "heading",
+      "file": "RELEASING.md",
+      "line": 5,
+      "language": "markdown",
+      "source": "EXTRACTED"
+    },
+    {
+      "id": "doc:RELEASING.md:63:release-artifacts",
+      "label": "Release artifacts",
+      "kind": "heading",
+      "file": "RELEASING.md",
+      "line": 63,
+      "language": "markdown",
+      "source": "EXTRACTED"
+    },
+    {
+      "id": "doc:RELEASING.md:70:testing-on-main",
+      "label": "Testing on main",
+      "kind": "heading",
+      "file": "RELEASING.md",
+      "line": 70,
+      "language": "markdown",
+      "source": "EXTRACTED"
+    },
+    {
+      "id": "doc:RELEASING.md:82:rollback",
+      "label": "Rollback",
+      "kind": "heading",
+      "file": "RELEASING.md",
+      "line": 82,
+      "language": "markdown",
+      "source": "EXTRACTED"
+    },
+    {
+      "id": "doc:SECURITY.md:15:scope",
+      "label": "Scope",
+      "kind": "heading",
+      "file": "SECURITY.md",
+      "line": 15,
+      "language": "markdown",
+      "source": "EXTRACTED"
+    },
+    {
+      "id": "doc:SECURITY.md:1:security-policy",
+      "label": "Security policy",
+      "kind": "heading",
+      "file": "SECURITY.md",
+      "line": 1,
+      "language": "markdown",
+      "source": "EXTRACTED"
+    },
+    {
+      "id": "doc:SECURITY.md:3:supported-versions",
+      "label": "Supported versions",
+      "kind": "heading",
+      "file": "SECURITY.md",
+      "line": 3,
+      "language": "markdown",
+      "source": "EXTRACTED"
+    },
+    {
+      "id": "doc:SECURITY.md:7:reporting-a-vulnerability",
+      "label": "Reporting a vulnerability",
+      "kind": "heading",
+      "file": "SECURITY.md",
+      "line": 7,
+      "language": "markdown",
       "source": "EXTRACTED"
     },
     {
@@ -420,7 +532,6 @@
       "file": "SKILL.md",
       "line": 109,
       "language": "markdown",
-      "community": "community-4",
       "source": "EXTRACTED"
     },
     {
@@ -430,7 +541,6 @@
       "file": "SKILL.md",
       "line": 121,
       "language": "markdown",
-      "community": "community-4",
       "source": "EXTRACTED"
     },
     {
@@ -440,7 +550,6 @@
       "file": "SKILL.md",
       "line": 142,
       "language": "markdown",
-      "community": "community-4",
       "source": "EXTRACTED"
     },
     {
@@ -450,7 +559,6 @@
       "file": "SKILL.md",
       "line": 19,
       "language": "markdown",
-      "community": "community-4",
       "source": "EXTRACTED"
     },
     {
@@ -460,7 +568,6 @@
       "file": "SKILL.md",
       "line": 1,
       "language": "markdown",
-      "community": "community-4",
       "source": "EXTRACTED"
     },
     {
@@ -470,7 +577,6 @@
       "file": "SKILL.md",
       "line": 31,
       "language": "markdown",
-      "community": "community-4",
       "source": "EXTRACTED"
     },
     {
@@ -480,7 +586,6 @@
       "file": "SKILL.md",
       "line": 58,
       "language": "markdown",
-      "community": "community-4",
       "source": "EXTRACTED"
     },
     {
@@ -490,7 +595,6 @@
       "file": "SKILL.md",
       "line": 67,
       "language": "markdown",
-      "community": "community-4",
       "source": "EXTRACTED"
     },
     {
@@ -500,7 +604,6 @@
       "file": "SKILL.md",
       "line": 7,
       "language": "markdown",
-      "community": "community-4",
       "source": "EXTRACTED"
     },
     {
@@ -510,7 +613,6 @@
       "file": "SKILL.md",
       "line": 82,
       "language": "markdown",
-      "community": "community-4",
       "source": "EXTRACTED"
     },
     {
@@ -520,7 +622,6 @@
       "file": "docs/TESTING.md",
       "line": 113,
       "language": "markdown",
-      "community": "community-5",
       "source": "EXTRACTED"
     },
     {
@@ -530,7 +631,6 @@
       "file": "docs/TESTING.md",
       "line": 121,
       "language": "markdown",
-      "community": "community-5",
       "source": "EXTRACTED"
     },
     {
@@ -540,7 +640,6 @@
       "file": "docs/TESTING.md",
       "line": 127,
       "language": "markdown",
-      "community": "community-5",
       "source": "EXTRACTED"
     },
     {
@@ -550,7 +649,6 @@
       "file": "docs/TESTING.md",
       "line": 16,
       "language": "markdown",
-      "community": "community-5",
       "source": "EXTRACTED"
     },
     {
@@ -560,7 +658,6 @@
       "file": "docs/TESTING.md",
       "line": 1,
       "language": "markdown",
-      "community": "community-5",
       "source": "EXTRACTED"
     },
     {
@@ -570,7 +667,6 @@
       "file": "docs/TESTING.md",
       "line": 28,
       "language": "markdown",
-      "community": "community-5",
       "source": "EXTRACTED"
     },
     {
@@ -580,7 +676,6 @@
       "file": "docs/TESTING.md",
       "line": 55,
       "language": "markdown",
-      "community": "community-5",
       "source": "EXTRACTED"
     },
     {
@@ -590,7 +685,6 @@
       "file": "docs/TESTING.md",
       "line": 5,
       "language": "markdown",
-      "community": "community-5",
       "source": "EXTRACTED"
     },
     {
@@ -600,7 +694,6 @@
       "file": "docs/TESTING.md",
       "line": 84,
       "language": "markdown",
-      "community": "community-5",
       "source": "EXTRACTED"
     },
     {
@@ -610,7 +703,6 @@
       "file": "icm/01-problem/CONTEXT.md",
       "line": 13,
       "language": "markdown",
-      "community": "community-10",
       "source": "EXTRACTED"
     },
     {
@@ -620,7 +712,6 @@
       "file": "icm/01-problem/CONTEXT.md",
       "line": 1,
       "language": "markdown",
-      "community": "community-10",
       "source": "EXTRACTED"
     },
     {
@@ -630,7 +721,6 @@
       "file": "icm/01-problem/CONTEXT.md",
       "line": 3,
       "language": "markdown",
-      "community": "community-10",
       "source": "EXTRACTED"
     },
     {
@@ -640,7 +730,6 @@
       "file": "icm/01-problem/CONTEXT.md",
       "line": 6,
       "language": "markdown",
-      "community": "community-10",
       "source": "EXTRACTED"
     },
     {
@@ -650,7 +739,6 @@
       "file": "icm/02-planning/CONTEXT.md",
       "line": 14,
       "language": "markdown",
-      "community": "community-11",
       "source": "EXTRACTED"
     },
     {
@@ -660,7 +748,6 @@
       "file": "icm/02-planning/CONTEXT.md",
       "line": 1,
       "language": "markdown",
-      "community": "community-11",
       "source": "EXTRACTED"
     },
     {
@@ -670,7 +757,6 @@
       "file": "icm/02-planning/CONTEXT.md",
       "line": 3,
       "language": "markdown",
-      "community": "community-11",
       "source": "EXTRACTED"
     },
     {
@@ -680,7 +766,6 @@
       "file": "icm/02-planning/CONTEXT.md",
       "line": 6,
       "language": "markdown",
-      "community": "community-11",
       "source": "EXTRACTED"
     },
     {
@@ -690,7 +775,6 @@
       "file": "icm/03-implementation/CONTEXT.md",
       "line": 13,
       "language": "markdown",
-      "community": "community-9",
       "source": "EXTRACTED"
     },
     {
@@ -700,7 +784,6 @@
       "file": "icm/03-implementation/CONTEXT.md",
       "line": 1,
       "language": "markdown",
-      "community": "community-9",
       "source": "EXTRACTED"
     },
     {
@@ -710,7 +793,6 @@
       "file": "icm/03-implementation/CONTEXT.md",
       "line": 3,
       "language": "markdown",
-      "community": "community-9",
       "source": "EXTRACTED"
     },
     {
@@ -720,7 +802,6 @@
       "file": "icm/03-implementation/CONTEXT.md",
       "line": 8,
       "language": "markdown",
-      "community": "community-9",
       "source": "EXTRACTED"
     },
     {
@@ -730,7 +811,6 @@
       "file": "icm/04-testing/CONTEXT.md",
       "line": 13,
       "language": "markdown",
-      "community": "community-7",
       "source": "EXTRACTED"
     },
     {
@@ -740,7 +820,6 @@
       "file": "icm/04-testing/CONTEXT.md",
       "line": 1,
       "language": "markdown",
-      "community": "community-7",
       "source": "EXTRACTED"
     },
     {
@@ -750,7 +829,6 @@
       "file": "icm/04-testing/CONTEXT.md",
       "line": 3,
       "language": "markdown",
-      "community": "community-7",
       "source": "EXTRACTED"
     },
     {
@@ -760,7 +838,15 @@
       "file": "icm/05-reflection/CONTEXT.md",
       "line": 14,
       "language": "markdown",
-      "community": "community-12",
+      "source": "EXTRACTED"
+    },
+    {
+      "id": "doc:icm/05-reflection/CONTEXT.md:18:release-lessons",
+      "label": "Release lessons",
+      "kind": "heading",
+      "file": "icm/05-reflection/CONTEXT.md",
+      "line": 18,
+      "language": "markdown",
       "source": "EXTRACTED"
     },
     {
@@ -770,7 +856,6 @@
       "file": "icm/05-reflection/CONTEXT.md",
       "line": 1,
       "language": "markdown",
-      "community": "community-12",
       "source": "EXTRACTED"
     },
     {
@@ -780,7 +865,6 @@
       "file": "icm/05-reflection/CONTEXT.md",
       "line": 3,
       "language": "markdown",
-      "community": "community-12",
       "source": "EXTRACTED"
     },
     {
@@ -790,7 +874,6 @@
       "file": "icm/05-reflection/CONTEXT.md",
       "line": 8,
       "language": "markdown",
-      "community": "community-12",
       "source": "EXTRACTED"
     },
     {
@@ -800,7 +883,6 @@
       "file": "reports/load_report.md",
       "line": 1,
       "language": "markdown",
-      "community": "community-17",
       "source": "EXTRACTED"
     },
     {
@@ -810,17 +892,15 @@
       "file": "reports/performance_report.md",
       "line": 1,
       "language": "markdown",
-      "community": "community-18",
       "source": "EXTRACTED"
     },
     {
-      "id": "file:.cursor/rules/icm-agent-memory.mdc",
-      "label": "icm-agent-memory.mdc",
+      "id": "file:.cursor/rules/mcp-sources.mdc",
+      "label": "mcp-sources.mdc",
       "kind": "file",
-      "file": ".cursor/rules/icm-agent-memory.mdc",
+      "file": ".cursor/rules/mcp-sources.mdc",
       "line": 1,
       "language": "markdown",
-      "community": "community-13",
       "source": "EXTRACTED"
     },
     {
@@ -830,7 +910,15 @@
       "file": ".github/workflows/ci.yml",
       "line": 1,
       "language": "yaml",
-      "community": "community-20",
+      "source": "EXTRACTED"
+    },
+    {
+      "id": "file:.github/workflows/release.yml",
+      "label": "release.yml",
+      "kind": "file",
+      "file": ".github/workflows/release.yml",
+      "line": 1,
+      "language": "yaml",
       "source": "EXTRACTED"
     },
     {
@@ -840,7 +928,6 @@
       "file": "AGENTS.md",
       "line": 1,
       "language": "markdown",
-      "community": "community-15",
       "source": "EXTRACTED"
     },
     {
@@ -850,7 +937,6 @@
       "file": "CLAUDE.md",
       "line": 1,
       "language": "markdown",
-      "community": "community-14",
       "source": "EXTRACTED"
     },
     {
@@ -860,7 +946,6 @@
       "file": "GEMINI.md",
       "line": 1,
       "language": "markdown",
-      "community": "community-16",
       "source": "EXTRACTED"
     },
     {
@@ -870,7 +955,6 @@
       "file": "HARNESSES.md",
       "line": 1,
       "language": "markdown",
-      "community": "community-3",
       "source": "EXTRACTED"
     },
     {
@@ -880,7 +964,15 @@
       "file": "ICM_RULES.md",
       "line": 1,
       "language": "markdown",
-      "community": "community-8",
+      "source": "EXTRACTED"
+    },
+    {
+      "id": "file:LICENSE",
+      "label": "LICENSE",
+      "kind": "file",
+      "file": "LICENSE",
+      "line": 1,
+      "language": "text",
       "source": "EXTRACTED"
     },
     {
@@ -890,7 +982,6 @@
       "file": "Makefile",
       "line": 1,
       "language": "text",
-      "community": "community-21",
       "source": "EXTRACTED"
     },
     {
@@ -900,7 +991,24 @@
       "file": "README.md",
       "line": 1,
       "language": "markdown",
-      "community": "community-2",
+      "source": "EXTRACTED"
+    },
+    {
+      "id": "file:RELEASING.md",
+      "label": "RELEASING.md",
+      "kind": "file",
+      "file": "RELEASING.md",
+      "line": 1,
+      "language": "markdown",
+      "source": "EXTRACTED"
+    },
+    {
+      "id": "file:SECURITY.md",
+      "label": "SECURITY.md",
+      "kind": "file",
+      "file": "SECURITY.md",
+      "line": 1,
+      "language": "markdown",
       "source": "EXTRACTED"
     },
     {
@@ -910,7 +1018,6 @@
       "file": "SKILL.md",
       "line": 1,
       "language": "markdown",
-      "community": "community-4",
       "source": "EXTRACTED"
     },
     {
@@ -920,7 +1027,6 @@
       "file": "docs/TESTING.md",
       "line": 1,
       "language": "markdown",
-      "community": "community-5",
       "source": "EXTRACTED"
     },
     {
@@ -930,7 +1036,6 @@
       "file": "graphify-out/memory/LESSONS.md",
       "line": 1,
       "language": "markdown",
-      "community": "community-7",
       "source": "EXTRACTED"
     },
     {
@@ -940,7 +1045,6 @@
       "file": "icm/01-problem/CONTEXT.md",
       "line": 1,
       "language": "markdown",
-      "community": "community-10",
       "source": "EXTRACTED"
     },
     {
@@ -950,7 +1054,6 @@
       "file": "icm/02-planning/CONTEXT.md",
       "line": 1,
       "language": "markdown",
-      "community": "community-11",
       "source": "EXTRACTED"
     },
     {
@@ -960,7 +1063,6 @@
       "file": "icm/03-implementation/CONTEXT.md",
       "line": 1,
       "language": "markdown",
-      "community": "community-9",
       "source": "EXTRACTED"
     },
     {
@@ -970,7 +1072,6 @@
       "file": "icm/04-testing/CONTEXT.md",
       "line": 1,
       "language": "markdown",
-      "community": "community-7",
       "source": "EXTRACTED"
     },
     {
@@ -980,7 +1081,6 @@
       "file": "icm/05-reflection/CONTEXT.md",
       "line": 1,
       "language": "markdown",
-      "community": "community-12",
       "source": "EXTRACTED"
     },
     {
@@ -990,7 +1090,6 @@
       "file": "icm/auto.json",
       "line": 1,
       "language": "json",
-      "community": "community-22",
       "source": "EXTRACTED"
     },
     {
@@ -1000,7 +1099,6 @@
       "file": "pyproject.toml",
       "line": 1,
       "language": "toml",
-      "community": "community-19",
       "source": "EXTRACTED"
     },
     {
@@ -1010,7 +1108,6 @@
       "file": "reports/load_report.json",
       "line": 1,
       "language": "json",
-      "community": "community-23",
       "source": "EXTRACTED"
     },
     {
@@ -1020,7 +1117,6 @@
       "file": "reports/load_report.md",
       "line": 1,
       "language": "markdown",
-      "community": "community-17",
       "source": "EXTRACTED"
     },
     {
@@ -1030,7 +1126,6 @@
       "file": "reports/performance_report.json",
       "line": 1,
       "language": "json",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1040,7 +1135,6 @@
       "file": "reports/performance_report.md",
       "line": 1,
       "language": "markdown",
-      "community": "community-18",
       "source": "EXTRACTED"
     },
     {
@@ -1050,7 +1144,6 @@
       "file": "scripts/benchmark.py",
       "line": 1,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1060,7 +1153,6 @@
       "file": "scripts/load_test.py",
       "line": 1,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1070,7 +1162,6 @@
       "file": "src/mcp_sources/__init__.py",
       "line": 1,
       "language": "python",
-      "community": "community-24",
       "source": "EXTRACTED"
     },
     {
@@ -1080,7 +1171,6 @@
       "file": "src/mcp_sources/config.py",
       "line": 1,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1090,7 +1180,6 @@
       "file": "src/mcp_sources/errors.py",
       "line": 1,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1100,7 +1189,6 @@
       "file": "src/mcp_sources/retry.py",
       "line": 1,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1110,7 +1198,6 @@
       "file": "src/mcp_sources/server.py",
       "line": 1,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1120,7 +1207,6 @@
       "file": "src/mcp_sources/sources/__init__.py",
       "line": 1,
       "language": "python",
-      "community": "community-25",
       "source": "EXTRACTED"
     },
     {
@@ -1130,7 +1216,6 @@
       "file": "src/mcp_sources/sources/github.py",
       "line": 1,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1140,7 +1225,6 @@
       "file": "src/mcp_sources/sources/notion.py",
       "line": 1,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1150,7 +1234,6 @@
       "file": "src/mcp_sources/sources/sqlite.py",
       "line": 1,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1160,7 +1243,6 @@
       "file": "tests/conftest.py",
       "line": 1,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1170,7 +1252,6 @@
       "file": "tests/integration/test_live.py",
       "line": 1,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1180,7 +1261,6 @@
       "file": "tests/integration/test_stdio_e2e.py",
       "line": 1,
       "language": "python",
-      "community": "community-6",
       "source": "EXTRACTED"
     },
     {
@@ -1190,7 +1270,6 @@
       "file": "tests/test_github.py",
       "line": 1,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1200,7 +1279,6 @@
       "file": "tests/test_isolation.py",
       "line": 1,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1210,7 +1288,6 @@
       "file": "tests/test_load.py",
       "line": 1,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1220,7 +1297,6 @@
       "file": "tests/test_notion.py",
       "line": 1,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1230,7 +1306,6 @@
       "file": "tests/test_performance.py",
       "line": 1,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1240,7 +1315,6 @@
       "file": "tests/test_server.py",
       "line": 1,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1250,7 +1324,15 @@
       "file": "tests/test_sqlite.py",
       "line": 1,
       "language": "python",
-      "community": "community-1",
+      "source": "EXTRACTED"
+    },
+    {
+      "id": "lesson:10",
+      "label": "- [2026-12-21 00:36:52] [05-reflection] Agent instruction files (AGENTS.md, CLAUDE.md, GEMINI.md, ICM_RULES.md, HARNESSES.md, SKILL.md, Cursor rule) now use ...",
+      "kind": "lesson",
+      "file": "graphify-out/memory/LESSONS.md",
+      "line": 10,
+      "language": "markdown",
       "source": "EXTRACTED"
     },
     {
@@ -1260,7 +1342,6 @@
       "file": "graphify-out/memory/LESSONS.md",
       "line": 4,
       "language": "markdown",
-      "community": "community-10",
       "source": "EXTRACTED"
     },
     {
@@ -1270,7 +1351,6 @@
       "file": "graphify-out/memory/LESSONS.md",
       "line": 5,
       "language": "markdown",
-      "community": "community-9",
       "source": "EXTRACTED"
     },
     {
@@ -1280,7 +1360,6 @@
       "file": "graphify-out/memory/LESSONS.md",
       "line": 6,
       "language": "markdown",
-      "community": "community-7",
       "source": "EXTRACTED"
     },
     {
@@ -1290,7 +1369,6 @@
       "file": "graphify-out/memory/LESSONS.md",
       "line": 7,
       "language": "markdown",
-      "community": "community-7",
       "source": "EXTRACTED"
     },
     {
@@ -1300,7 +1378,6 @@
       "file": "graphify-out/memory/LESSONS.md",
       "line": 8,
       "language": "markdown",
-      "community": "community-9",
       "source": "EXTRACTED"
     },
     {
@@ -1310,7 +1387,6 @@
       "file": "graphify-out/memory/LESSONS.md",
       "line": 9,
       "language": "markdown",
-      "community": "community-7",
       "source": "EXTRACTED"
     },
     {
@@ -1318,7 +1394,6 @@
       "label": "=",
       "kind": "module",
       "language": "module",
-      "community": "community-19",
       "source": "EXTRACTED"
     },
     {
@@ -1326,7 +1401,6 @@
       "label": "__future__",
       "kind": "module",
       "language": "module",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1334,7 +1408,6 @@
       "label": "aiosqlite",
       "kind": "module",
       "language": "module",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1342,7 +1415,6 @@
       "label": "argparse",
       "kind": "module",
       "language": "module",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1350,7 +1422,6 @@
       "label": "asyncio",
       "kind": "module",
       "language": "module",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1358,7 +1429,6 @@
       "label": "base64",
       "kind": "module",
       "language": "module",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1366,7 +1436,6 @@
       "label": "contextlib",
       "kind": "module",
       "language": "module",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1374,7 +1443,6 @@
       "label": "dataclasses",
       "kind": "module",
       "language": "module",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1382,7 +1450,6 @@
       "label": "httpx",
       "kind": "module",
       "language": "module",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1390,7 +1457,6 @@
       "label": "importlib.metadata",
       "kind": "module",
       "language": "module",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1398,7 +1464,6 @@
       "label": "json",
       "kind": "module",
       "language": "module",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1406,7 +1471,6 @@
       "label": "logging",
       "kind": "module",
       "language": "module",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1414,7 +1478,6 @@
       "label": "mcp",
       "kind": "module",
       "language": "module",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1422,7 +1485,6 @@
       "label": "mcp.server.mcpserver",
       "kind": "module",
       "language": "module",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1430,7 +1492,6 @@
       "label": "mcp.server.mcpserver.exceptions",
       "kind": "module",
       "language": "module",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1438,7 +1499,6 @@
       "label": "mcp.types",
       "kind": "module",
       "language": "module",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1446,7 +1506,6 @@
       "label": "mcp_sources.config",
       "kind": "module",
       "language": "module",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1454,7 +1513,6 @@
       "label": "mcp_sources.errors",
       "kind": "module",
       "language": "module",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1462,7 +1520,6 @@
       "label": "mcp_sources.retry",
       "kind": "module",
       "language": "module",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1470,7 +1527,6 @@
       "label": "mcp_sources.server",
       "kind": "module",
       "language": "module",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1478,7 +1534,6 @@
       "label": "mcp_sources.sources",
       "kind": "module",
       "language": "module",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1486,7 +1541,6 @@
       "label": "mcp_sources.sources.github",
       "kind": "module",
       "language": "module",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1494,7 +1548,6 @@
       "label": "mcp_sources.sources.notion",
       "kind": "module",
       "language": "module",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1502,7 +1555,6 @@
       "label": "mcp_sources.sources.sqlite",
       "kind": "module",
       "language": "module",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1510,7 +1562,6 @@
       "label": "os",
       "kind": "module",
       "language": "module",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1518,7 +1569,6 @@
       "label": "pathlib",
       "kind": "module",
       "language": "module",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1526,7 +1576,6 @@
       "label": "pytest",
       "kind": "module",
       "language": "module",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1534,7 +1583,6 @@
       "label": "re",
       "kind": "module",
       "language": "module",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1542,7 +1590,6 @@
       "label": "respx",
       "kind": "module",
       "language": "module",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1550,7 +1597,6 @@
       "label": "statistics",
       "kind": "module",
       "language": "module",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1558,7 +1604,6 @@
       "label": "sys",
       "kind": "module",
       "language": "module",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1566,7 +1611,6 @@
       "label": "tempfile",
       "kind": "module",
       "language": "module",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1574,7 +1618,6 @@
       "label": "time",
       "kind": "module",
       "language": "module",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1582,7 +1625,6 @@
       "label": "typing",
       "kind": "module",
       "language": "module",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1592,7 +1634,6 @@
       "file": "scripts/benchmark.py",
       "line": 29,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1602,7 +1643,6 @@
       "file": "scripts/benchmark.py",
       "line": 37,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1612,7 +1652,6 @@
       "file": "scripts/benchmark.py",
       "line": 123,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1622,7 +1661,6 @@
       "file": "scripts/benchmark.py",
       "line": 86,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1632,7 +1670,6 @@
       "file": "scripts/benchmark.py",
       "line": 61,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1642,7 +1679,6 @@
       "file": "scripts/benchmark.py",
       "line": 49,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1652,7 +1688,6 @@
       "file": "scripts/benchmark.py",
       "line": 73,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1662,7 +1697,6 @@
       "file": "scripts/benchmark.py",
       "line": 141,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1672,7 +1706,6 @@
       "file": "scripts/benchmark.py",
       "line": 74,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1682,7 +1715,6 @@
       "file": "scripts/benchmark.py",
       "line": 113,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1692,7 +1724,6 @@
       "file": "scripts/load_test.py",
       "line": 56,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1702,7 +1733,6 @@
       "file": "scripts/load_test.py",
       "line": 30,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1712,7 +1742,6 @@
       "file": "scripts/load_test.py",
       "line": 38,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1722,7 +1751,6 @@
       "file": "scripts/load_test.py",
       "line": 229,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1732,7 +1760,6 @@
       "file": "scripts/load_test.py",
       "line": 84,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1742,7 +1769,6 @@
       "file": "scripts/load_test.py",
       "line": 111,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1752,7 +1778,6 @@
       "file": "scripts/load_test.py",
       "line": 145,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1762,7 +1787,6 @@
       "file": "scripts/load_test.py",
       "line": 196,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1772,7 +1796,6 @@
       "file": "scripts/load_test.py",
       "line": 248,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1782,7 +1805,6 @@
       "file": "scripts/load_test.py",
       "line": 61,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1792,7 +1814,6 @@
       "file": "scripts/load_test.py",
       "line": 212,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1802,7 +1823,6 @@
       "file": "scripts/load_test.py",
       "line": 93,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1812,7 +1832,6 @@
       "file": "scripts/load_test.py",
       "line": 156,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1822,7 +1841,6 @@
       "file": "scripts/load_test.py",
       "line": 122,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1832,7 +1850,6 @@
       "file": "scripts/load_test.py",
       "line": 78,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1842,7 +1859,6 @@
       "file": "src/mcp_sources/config.py",
       "line": 17,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1852,7 +1868,6 @@
       "file": "src/mcp_sources/config.py",
       "line": 9,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1862,7 +1877,6 @@
       "file": "src/mcp_sources/config.py",
       "line": 29,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1872,7 +1886,6 @@
       "file": "src/mcp_sources/errors.py",
       "line": 23,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1882,7 +1895,6 @@
       "file": "src/mcp_sources/errors.py",
       "line": 11,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1892,7 +1904,6 @@
       "file": "src/mcp_sources/errors.py",
       "line": 19,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1902,7 +1913,6 @@
       "file": "src/mcp_sources/errors.py",
       "line": 14,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1912,7 +1922,6 @@
       "file": "src/mcp_sources/retry.py",
       "line": 16,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1922,7 +1931,6 @@
       "file": "src/mcp_sources/server.py",
       "line": 51,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1932,7 +1940,6 @@
       "file": "src/mcp_sources/server.py",
       "line": 31,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1942,7 +1949,6 @@
       "file": "src/mcp_sources/server.py",
       "line": 58,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1952,7 +1958,6 @@
       "file": "src/mcp_sources/server.py",
       "line": 132,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1962,7 +1967,6 @@
       "file": "src/mcp_sources/server.py",
       "line": 110,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1972,7 +1976,6 @@
       "file": "src/mcp_sources/server.py",
       "line": 121,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1982,7 +1985,6 @@
       "file": "src/mcp_sources/server.py",
       "line": 103,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -1992,7 +1994,6 @@
       "file": "src/mcp_sources/server.py",
       "line": 78,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2002,7 +2003,6 @@
       "file": "src/mcp_sources/server.py",
       "line": 219,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2012,7 +2012,6 @@
       "file": "src/mcp_sources/server.py",
       "line": 158,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2022,7 +2021,6 @@
       "file": "src/mcp_sources/server.py",
       "line": 151,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2032,7 +2030,6 @@
       "file": "src/mcp_sources/server.py",
       "line": 144,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2042,7 +2039,6 @@
       "file": "src/mcp_sources/server.py",
       "line": 38,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2052,7 +2048,6 @@
       "file": "src/mcp_sources/server.py",
       "line": 209,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2062,7 +2057,6 @@
       "file": "src/mcp_sources/server.py",
       "line": 190,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2072,7 +2066,6 @@
       "file": "src/mcp_sources/server.py",
       "line": 199,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2082,7 +2075,6 @@
       "file": "src/mcp_sources/server.py",
       "line": 176,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2092,7 +2084,6 @@
       "file": "src/mcp_sources/server.py",
       "line": 183,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2102,7 +2093,6 @@
       "file": "src/mcp_sources/sources/github.py",
       "line": 16,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2112,7 +2102,6 @@
       "file": "src/mcp_sources/sources/github.py",
       "line": 17,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2122,7 +2111,6 @@
       "file": "src/mcp_sources/sources/github.py",
       "line": 50,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2132,7 +2120,6 @@
       "file": "src/mcp_sources/sources/github.py",
       "line": 40,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2142,7 +2129,6 @@
       "file": "src/mcp_sources/sources/github.py",
       "line": 37,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2152,7 +2138,6 @@
       "file": "src/mcp_sources/sources/github.py",
       "line": 96,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2162,7 +2147,6 @@
       "file": "src/mcp_sources/sources/github.py",
       "line": 70,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2172,7 +2156,6 @@
       "file": "src/mcp_sources/sources/github.py",
       "line": 181,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2182,7 +2165,6 @@
       "file": "src/mcp_sources/sources/github.py",
       "line": 136,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2192,7 +2174,6 @@
       "file": "src/mcp_sources/sources/github.py",
       "line": 163,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2202,7 +2183,6 @@
       "file": "src/mcp_sources/sources/github.py",
       "line": 123,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2212,7 +2192,6 @@
       "file": "src/mcp_sources/sources/github.py",
       "line": 112,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2222,7 +2201,6 @@
       "file": "src/mcp_sources/sources/github.py",
       "line": 86,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2232,7 +2210,6 @@
       "file": "src/mcp_sources/sources/github.py",
       "line": 63,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2242,7 +2219,6 @@
       "file": "src/mcp_sources/sources/notion.py",
       "line": 15,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2252,7 +2228,6 @@
       "file": "src/mcp_sources/sources/notion.py",
       "line": 16,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2262,7 +2237,6 @@
       "file": "src/mcp_sources/sources/notion.py",
       "line": 177,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2272,7 +2246,6 @@
       "file": "src/mcp_sources/sources/notion.py",
       "line": 88,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2282,7 +2255,6 @@
       "file": "src/mcp_sources/sources/notion.py",
       "line": 164,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2292,7 +2264,6 @@
       "file": "src/mcp_sources/sources/notion.py",
       "line": 43,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2302,7 +2273,6 @@
       "file": "src/mcp_sources/sources/notion.py",
       "line": 53,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2312,7 +2282,6 @@
       "file": "src/mcp_sources/sources/notion.py",
       "line": 39,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2322,7 +2291,6 @@
       "file": "src/mcp_sources/sources/notion.py",
       "line": 173,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2332,7 +2300,6 @@
       "file": "src/mcp_sources/sources/notion.py",
       "line": 36,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2342,7 +2309,6 @@
       "file": "src/mcp_sources/sources/notion.py",
       "line": 101,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2352,7 +2318,6 @@
       "file": "src/mcp_sources/sources/notion.py",
       "line": 80,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2362,7 +2327,6 @@
       "file": "src/mcp_sources/sources/notion.py",
       "line": 74,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2372,7 +2336,6 @@
       "file": "src/mcp_sources/sources/notion.py",
       "line": 136,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2382,7 +2345,6 @@
       "file": "src/mcp_sources/sources/notion.py",
       "line": 215,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2392,7 +2354,6 @@
       "file": "src/mcp_sources/sources/notion.py",
       "line": 199,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2402,7 +2363,6 @@
       "file": "src/mcp_sources/sources/notion.py",
       "line": 146,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2412,7 +2372,6 @@
       "file": "src/mcp_sources/sources/notion.py",
       "line": 68,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2422,7 +2381,6 @@
       "file": "src/mcp_sources/sources/sqlite.py",
       "line": 18,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2432,7 +2390,6 @@
       "file": "src/mcp_sources/sources/sqlite.py",
       "line": 19,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2442,7 +2399,6 @@
       "file": "src/mcp_sources/sources/sqlite.py",
       "line": 23,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2452,7 +2408,6 @@
       "file": "src/mcp_sources/sources/sqlite.py",
       "line": 67,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2462,7 +2417,6 @@
       "file": "src/mcp_sources/sources/sqlite.py",
       "line": 99,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2472,7 +2426,6 @@
       "file": "src/mcp_sources/sources/sqlite.py",
       "line": 39,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2482,7 +2435,6 @@
       "file": "src/mcp_sources/sources/sqlite.py",
       "line": 50,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2492,7 +2444,6 @@
       "file": "src/mcp_sources/sources/sqlite.py",
       "line": 118,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2502,7 +2453,6 @@
       "file": "src/mcp_sources/sources/sqlite.py",
       "line": 124,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2512,7 +2462,6 @@
       "file": "src/mcp_sources/sources/sqlite.py",
       "line": 108,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2522,7 +2471,6 @@
       "file": "src/mcp_sources/sources/sqlite.py",
       "line": 112,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2532,7 +2480,6 @@
       "file": "tests/conftest.py",
       "line": 9,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2542,7 +2489,6 @@
       "file": "tests/conftest.py",
       "line": 24,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2552,7 +2498,6 @@
       "file": "tests/integration/test_live.py",
       "line": 23,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2562,7 +2507,6 @@
       "file": "tests/integration/test_live.py",
       "line": 63,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2572,7 +2516,6 @@
       "file": "tests/integration/test_live.py",
       "line": 39,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2582,7 +2525,6 @@
       "file": "tests/integration/test_live.py",
       "line": 54,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2592,7 +2534,6 @@
       "file": "tests/integration/test_stdio_e2e.py",
       "line": 25,
       "language": "python",
-      "community": "community-6",
       "source": "EXTRACTED"
     },
     {
@@ -2602,7 +2543,6 @@
       "file": "tests/integration/test_stdio_e2e.py",
       "line": 41,
       "language": "python",
-      "community": "community-6",
       "source": "EXTRACTED"
     },
     {
@@ -2612,7 +2552,6 @@
       "file": "tests/integration/test_stdio_e2e.py",
       "line": 65,
       "language": "python",
-      "community": "community-6",
       "source": "EXTRACTED"
     },
     {
@@ -2622,7 +2561,6 @@
       "file": "tests/integration/test_stdio_e2e.py",
       "line": 55,
       "language": "python",
-      "community": "community-6",
       "source": "EXTRACTED"
     },
     {
@@ -2632,7 +2570,6 @@
       "file": "tests/integration/test_stdio_e2e.py",
       "line": 128,
       "language": "python",
-      "community": "community-6",
       "source": "EXTRACTED"
     },
     {
@@ -2642,7 +2579,6 @@
       "file": "tests/integration/test_stdio_e2e.py",
       "line": 112,
       "language": "python",
-      "community": "community-6",
       "source": "EXTRACTED"
     },
     {
@@ -2652,7 +2588,6 @@
       "file": "tests/integration/test_stdio_e2e.py",
       "line": 46,
       "language": "python",
-      "community": "community-6",
       "source": "EXTRACTED"
     },
     {
@@ -2662,7 +2597,6 @@
       "file": "tests/integration/test_stdio_e2e.py",
       "line": 93,
       "language": "python",
-      "community": "community-6",
       "source": "EXTRACTED"
     },
     {
@@ -2672,7 +2606,6 @@
       "file": "tests/test_github.py",
       "line": 78,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2682,7 +2615,6 @@
       "file": "tests/test_github.py",
       "line": 68,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2692,7 +2624,6 @@
       "file": "tests/test_github.py",
       "line": 50,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2702,7 +2633,6 @@
       "file": "tests/test_github.py",
       "line": 17,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2712,7 +2642,6 @@
       "file": "tests/test_github.py",
       "line": 40,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2722,7 +2651,6 @@
       "file": "tests/test_github.py",
       "line": 118,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2732,7 +2660,6 @@
       "file": "tests/test_github.py",
       "line": 91,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2742,7 +2669,6 @@
       "file": "tests/test_isolation.py",
       "line": 10,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2752,7 +2678,6 @@
       "file": "tests/test_isolation.py",
       "line": 29,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2762,7 +2687,6 @@
       "file": "tests/test_isolation.py",
       "line": 20,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2772,7 +2696,6 @@
       "file": "tests/test_isolation.py",
       "line": 32,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2782,7 +2705,6 @@
       "file": "tests/test_isolation.py",
       "line": 28,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2792,7 +2714,6 @@
       "file": "tests/test_isolation.py",
       "line": 9,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2802,7 +2723,6 @@
       "file": "tests/test_isolation.py",
       "line": 19,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2812,7 +2732,6 @@
       "file": "tests/test_load.py",
       "line": 19,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2822,7 +2741,6 @@
       "file": "tests/test_load.py",
       "line": 33,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2832,7 +2750,6 @@
       "file": "tests/test_load.py",
       "line": 14,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2842,7 +2759,6 @@
       "file": "tests/test_notion.py",
       "line": 83,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2852,7 +2768,6 @@
       "file": "tests/test_notion.py",
       "line": 75,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2862,7 +2777,6 @@
       "file": "tests/test_notion.py",
       "line": 49,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2872,7 +2786,6 @@
       "file": "tests/test_notion.py",
       "line": 39,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2882,7 +2795,6 @@
       "file": "tests/test_notion.py",
       "line": 17,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2892,7 +2804,6 @@
       "file": "tests/test_performance.py",
       "line": 18,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2902,7 +2813,6 @@
       "file": "tests/test_performance.py",
       "line": 24,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2912,7 +2822,6 @@
       "file": "tests/test_performance.py",
       "line": 52,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2922,7 +2831,6 @@
       "file": "tests/test_performance.py",
       "line": 74,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2932,7 +2840,6 @@
       "file": "tests/test_performance.py",
       "line": 94,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2942,7 +2849,6 @@
       "file": "tests/test_performance.py",
       "line": 34,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2952,7 +2858,6 @@
       "file": "tests/test_performance.py",
       "line": 51,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2962,7 +2867,6 @@
       "file": "tests/test_server.py",
       "line": 23,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2972,7 +2876,6 @@
       "file": "tests/test_server.py",
       "line": 68,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2982,7 +2885,6 @@
       "file": "tests/test_server.py",
       "line": 9,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -2992,7 +2894,6 @@
       "file": "tests/test_server.py",
       "line": 48,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -3002,7 +2903,6 @@
       "file": "tests/test_server.py",
       "line": 38,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -3012,7 +2912,6 @@
       "file": "tests/test_sqlite.py",
       "line": 17,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -3022,7 +2921,6 @@
       "file": "tests/test_sqlite.py",
       "line": 30,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -3032,7 +2930,6 @@
       "file": "tests/test_sqlite.py",
       "line": 55,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -3042,7 +2939,6 @@
       "file": "tests/test_sqlite.py",
       "line": 63,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -3052,7 +2948,6 @@
       "file": "tests/test_sqlite.py",
       "line": 48,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -3062,7 +2957,6 @@
       "file": "tests/test_sqlite.py",
       "line": 71,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -3072,7 +2966,6 @@
       "file": "tests/test_sqlite.py",
       "line": 88,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -3082,7 +2975,6 @@
       "file": "tests/test_sqlite.py",
       "line": 81,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     },
     {
@@ -3092,41 +2984,40 @@
       "file": "tests/test_sqlite.py",
       "line": 41,
       "language": "python",
-      "community": "community-1",
       "source": "EXTRACTED"
     }
   ],
   "edges": [
     {
-      "source": "file:.cursor/rules/icm-agent-memory.mdc",
-      "target": "doc:.cursor/rules/icm-agent-memory.mdc:10:commands",
+      "source": "file:.cursor/rules/mcp-sources.mdc",
+      "target": "doc:.cursor/rules/mcp-sources.mdc:10:commands",
       "relation": "contains",
       "context": "doc",
       "confidence": "EXTRACTED",
-      "file": ".cursor/rules/icm-agent-memory.mdc",
+      "file": ".cursor/rules/mcp-sources.mdc",
       "line": 10
     },
     {
-      "source": "file:.cursor/rules/icm-agent-memory.mdc",
-      "target": "doc:.cursor/rules/icm-agent-memory.mdc:25:guardrails",
+      "source": "file:.cursor/rules/mcp-sources.mdc",
+      "target": "doc:.cursor/rules/mcp-sources.mdc:25:guardrails",
       "relation": "contains",
       "context": "doc",
       "confidence": "EXTRACTED",
-      "file": ".cursor/rules/icm-agent-memory.mdc",
+      "file": ".cursor/rules/mcp-sources.mdc",
       "line": 25
     },
     {
-      "source": "file:.cursor/rules/icm-agent-memory.mdc",
-      "target": "doc:.cursor/rules/icm-agent-memory.mdc:6:icm-agent-memory",
+      "source": "file:.cursor/rules/mcp-sources.mdc",
+      "target": "doc:.cursor/rules/mcp-sources.mdc:6:mcp-sources",
       "relation": "contains",
       "context": "doc",
       "confidence": "EXTRACTED",
-      "file": ".cursor/rules/icm-agent-memory.mdc",
+      "file": ".cursor/rules/mcp-sources.mdc",
       "line": 6
     },
     {
       "source": "file:AGENTS.md",
-      "target": "doc:AGENTS.md:1:icm-agent-memory---agent-instructions",
+      "target": "doc:AGENTS.md:1:mcp-sources---agent-instructions",
       "relation": "contains",
       "context": "doc",
       "confidence": "EXTRACTED",
@@ -3135,7 +3026,7 @@
     },
     {
       "source": "file:CLAUDE.md",
-      "target": "doc:CLAUDE.md:17:skill",
+      "target": "doc:CLAUDE.md:17:project-commands",
       "relation": "contains",
       "context": "doc",
       "confidence": "EXTRACTED",
@@ -3144,12 +3035,21 @@
     },
     {
       "source": "file:CLAUDE.md",
-      "target": "doc:CLAUDE.md:1:icm-agent-memory",
+      "target": "doc:CLAUDE.md:1:mcp-sources",
       "relation": "contains",
       "context": "doc",
       "confidence": "EXTRACTED",
       "file": "CLAUDE.md",
       "line": 1
+    },
+    {
+      "source": "file:CLAUDE.md",
+      "target": "doc:CLAUDE.md:28:skill",
+      "relation": "contains",
+      "context": "doc",
+      "confidence": "EXTRACTED",
+      "file": "CLAUDE.md",
+      "line": 28
     },
     {
       "source": "file:CLAUDE.md",
@@ -3162,7 +3062,16 @@
     },
     {
       "source": "file:GEMINI.md",
-      "target": "doc:GEMINI.md:1:icm-agent-memory",
+      "target": "doc:GEMINI.md:14:project-commands",
+      "relation": "contains",
+      "context": "doc",
+      "confidence": "EXTRACTED",
+      "file": "GEMINI.md",
+      "line": 14
+    },
+    {
+      "source": "file:GEMINI.md",
+      "target": "doc:GEMINI.md:1:mcp-sources",
       "relation": "contains",
       "context": "doc",
       "confidence": "EXTRACTED",
@@ -3198,7 +3107,7 @@
     },
     {
       "source": "file:HARNESSES.md",
-      "target": "doc:HARNESSES.md:1:using-icm-agent-memory-with-different-agent-harnesses",
+      "target": "doc:HARNESSES.md:1:using-mcp-sources-with-different-agent-harnesses",
       "relation": "contains",
       "context": "doc",
       "confidence": "EXTRACTED",
@@ -3288,7 +3197,7 @@
     },
     {
       "source": "file:ICM_RULES.md",
-      "target": "doc:ICM_RULES.md:1:icm-agent-memory-canonical-agent-rules",
+      "target": "doc:ICM_RULES.md:1:mcp-sources-canonical-agent-rules",
       "relation": "contains",
       "context": "doc",
       "confidence": "EXTRACTED",
@@ -3297,7 +3206,7 @@
     },
     {
       "source": "file:ICM_RULES.md",
-      "target": "doc:ICM_RULES.md:35:guardrails",
+      "target": "doc:ICM_RULES.md:35:project-commands",
       "relation": "contains",
       "context": "doc",
       "confidence": "EXTRACTED",
@@ -3306,16 +3215,7 @@
     },
     {
       "source": "file:ICM_RULES.md",
-      "target": "doc:ICM_RULES.md:46:icm-stages",
-      "relation": "contains",
-      "context": "doc",
-      "confidence": "EXTRACTED",
-      "file": "ICM_RULES.md",
-      "line": 46
-    },
-    {
-      "source": "file:ICM_RULES.md",
-      "target": "doc:ICM_RULES.md:54:design-limits-and-current-behavior",
+      "target": "doc:ICM_RULES.md:54:guardrails",
       "relation": "contains",
       "context": "doc",
       "confidence": "EXTRACTED",
@@ -3333,7 +3233,7 @@
     },
     {
       "source": "file:ICM_RULES.md",
-      "target": "doc:ICM_RULES.md:67:files",
+      "target": "doc:ICM_RULES.md:67:icm-stages",
       "relation": "contains",
       "context": "doc",
       "confidence": "EXTRACTED",
@@ -3341,130 +3241,193 @@
       "line": 67
     },
     {
-      "source": "file:README.md",
-      "target": "doc:README.md:116:known-limits",
+      "source": "file:ICM_RULES.md",
+      "target": "doc:ICM_RULES.md:75:design-limits-and-current-behavior",
       "relation": "contains",
       "context": "doc",
       "confidence": "EXTRACTED",
-      "file": "README.md",
-      "line": 116
+      "file": "ICM_RULES.md",
+      "line": 75
+    },
+    {
+      "source": "file:ICM_RULES.md",
+      "target": "doc:ICM_RULES.md:87:files",
+      "relation": "contains",
+      "context": "doc",
+      "confidence": "EXTRACTED",
+      "file": "ICM_RULES.md",
+      "line": 87
     },
     {
       "source": "file:README.md",
-      "target": "doc:README.md:11:architecture",
+      "target": "doc:README.md:109:tools",
       "relation": "contains",
       "context": "doc",
       "confidence": "EXTRACTED",
       "file": "README.md",
-      "line": 11
+      "line": 109
     },
     {
       "source": "file:README.md",
-      "target": "doc:README.md:124:comparison-with-production-mcp-servers",
+      "target": "doc:README.md:145:auth-per-source",
       "relation": "contains",
       "context": "doc",
       "confidence": "EXTRACTED",
       "file": "README.md",
-      "line": 124
+      "line": 145
     },
     {
       "source": "file:README.md",
-      "target": "doc:README.md:136:resume-summary",
+      "target": "doc:README.md:147:github",
       "relation": "contains",
       "context": "doc",
       "confidence": "EXTRACTED",
       "file": "README.md",
-      "line": 136
+      "line": 147
     },
     {
       "source": "file:README.md",
-      "target": "doc:README.md:1:mcp-sources",
+      "target": "doc:README.md:150:notion",
       "relation": "contains",
       "context": "doc",
       "confidence": "EXTRACTED",
       "file": "README.md",
-      "line": 1
+      "line": 150
     },
     {
       "source": "file:README.md",
-      "target": "doc:README.md:32:tools",
+      "target": "doc:README.md:153:sqlite",
       "relation": "contains",
       "context": "doc",
       "confidence": "EXTRACTED",
       "file": "README.md",
-      "line": 32
+      "line": 153
     },
     {
       "source": "file:README.md",
-      "target": "doc:README.md:62:auth-per-source",
+      "target": "doc:README.md:158:testing",
       "relation": "contains",
       "context": "doc",
       "confidence": "EXTRACTED",
       "file": "README.md",
-      "line": 62
+      "line": 158
     },
     {
       "source": "file:README.md",
-      "target": "doc:README.md:64:github",
+      "target": "doc:README.md:190:under-the-hood",
       "relation": "contains",
       "context": "doc",
       "confidence": "EXTRACTED",
       "file": "README.md",
-      "line": 64
+      "line": 190
     },
     {
       "source": "file:README.md",
-      "target": "doc:README.md:67:notion",
+      "target": "doc:README.md:245:known-limits",
       "relation": "contains",
       "context": "doc",
       "confidence": "EXTRACTED",
       "file": "README.md",
-      "line": 67
+      "line": 245
     },
     {
       "source": "file:README.md",
-      "target": "doc:README.md:70:sqlite",
+      "target": "doc:README.md:256:project-docs",
       "relation": "contains",
       "context": "doc",
       "confidence": "EXTRACTED",
       "file": "README.md",
-      "line": 70
+      "line": 256
     },
     {
       "source": "file:README.md",
-      "target": "doc:README.md:73:setup",
+      "target": "doc:README.md:270:license",
       "relation": "contains",
       "context": "doc",
       "confidence": "EXTRACTED",
       "file": "README.md",
-      "line": 73
+      "line": 270
     },
     {
       "source": "file:README.md",
-      "target": "doc:README.md:7:problem",
+      "target": "doc:README.md:29:why-mcp-sources",
       "relation": "contains",
       "context": "doc",
       "confidence": "EXTRACTED",
       "file": "README.md",
-      "line": 7
+      "line": 29
     },
     {
       "source": "file:README.md",
-      "target": "doc:README.md:82:run",
+      "target": "doc:README.md:37:what-it-does",
       "relation": "contains",
       "context": "doc",
       "confidence": "EXTRACTED",
       "file": "README.md",
-      "line": 82
+      "line": 37
     },
     {
       "source": "file:README.md",
-      "target": "doc:README.md:92:testing",
+      "target": "doc:README.md:52:architecture",
       "relation": "contains",
       "context": "doc",
       "confidence": "EXTRACTED",
       "file": "README.md",
-      "line": 92
+      "line": 52
+    },
+    {
+      "source": "file:README.md",
+      "target": "doc:README.md:58:performance-and-load",
+      "relation": "contains",
+      "context": "doc",
+      "confidence": "EXTRACTED",
+      "file": "README.md",
+      "line": 58
+    },
+    {
+      "source": "file:README.md",
+      "target": "doc:README.md:66:quick-start",
+      "relation": "contains",
+      "context": "doc",
+      "confidence": "EXTRACTED",
+      "file": "README.md",
+      "line": 66
+    },
+    {
+      "source": "file:README.md",
+      "target": "file:AGENTS.md",
+      "relation": "references",
+      "context": "doc",
+      "confidence": "EXTRACTED",
+      "file": "README.md",
+      "line": 261
+    },
+    {
+      "source": "file:README.md",
+      "target": "file:ICM_RULES.md",
+      "relation": "references",
+      "context": "doc",
+      "confidence": "EXTRACTED",
+      "file": "README.md",
+      "line": 261
+    },
+    {
+      "source": "file:README.md",
+      "target": "file:RELEASING.md",
+      "relation": "references",
+      "context": "doc",
+      "confidence": "EXTRACTED",
+      "file": "README.md",
+      "line": 259
+    },
+    {
+      "source": "file:README.md",
+      "target": "file:SECURITY.md",
+      "relation": "references",
+      "context": "doc",
+      "confidence": "EXTRACTED",
+      "file": "README.md",
+      "line": 260
     },
     {
       "source": "file:README.md",
@@ -3473,7 +3436,169 @@
       "context": "doc",
       "confidence": "EXTRACTED",
       "file": "README.md",
-      "line": 94
+      "line": 62
+    },
+    {
+      "source": "file:README.md",
+      "target": "file:docs/TESTING.md",
+      "relation": "references",
+      "context": "doc",
+      "confidence": "EXTRACTED",
+      "file": "README.md",
+      "line": 160
+    },
+    {
+      "source": "file:README.md",
+      "target": "file:docs/TESTING.md",
+      "relation": "references",
+      "context": "doc",
+      "confidence": "EXTRACTED",
+      "file": "README.md",
+      "line": 258
+    },
+    {
+      "source": "file:README.md",
+      "target": "file:reports/load_report.md",
+      "relation": "references",
+      "context": "doc",
+      "confidence": "EXTRACTED",
+      "file": "README.md",
+      "line": 263
+    },
+    {
+      "source": "file:README.md",
+      "target": "file:reports/performance_report.md",
+      "relation": "references",
+      "context": "doc",
+      "confidence": "EXTRACTED",
+      "file": "README.md",
+      "line": 262
+    },
+    {
+      "source": "file:RELEASING.md",
+      "target": "doc:RELEASING.md:1:releasing-mcp-sources",
+      "relation": "contains",
+      "context": "doc",
+      "confidence": "EXTRACTED",
+      "file": "RELEASING.md",
+      "line": 1
+    },
+    {
+      "source": "file:RELEASING.md",
+      "target": "doc:RELEASING.md:30:before-a-release",
+      "relation": "contains",
+      "context": "doc",
+      "confidence": "EXTRACTED",
+      "file": "RELEASING.md",
+      "line": 30
+    },
+    {
+      "source": "file:RELEASING.md",
+      "target": "doc:RELEASING.md:34:other-release-trigger-tag-push",
+      "relation": "contains",
+      "context": "doc",
+      "confidence": "EXTRACTED",
+      "file": "RELEASING.md",
+      "line": 34
+    },
+    {
+      "source": "file:RELEASING.md",
+      "target": "doc:RELEASING.md:45:re-running-and-updating-a-release",
+      "relation": "contains",
+      "context": "doc",
+      "confidence": "EXTRACTED",
+      "file": "RELEASING.md",
+      "line": 45
+    },
+    {
+      "source": "file:RELEASING.md",
+      "target": "doc:RELEASING.md:51:dry-run",
+      "relation": "contains",
+      "context": "doc",
+      "confidence": "EXTRACTED",
+      "file": "RELEASING.md",
+      "line": 51
+    },
+    {
+      "source": "file:RELEASING.md",
+      "target": "doc:RELEASING.md:5:one-click-release-recommended",
+      "relation": "contains",
+      "context": "doc",
+      "confidence": "EXTRACTED",
+      "file": "RELEASING.md",
+      "line": 5
+    },
+    {
+      "source": "file:RELEASING.md",
+      "target": "doc:RELEASING.md:63:release-artifacts",
+      "relation": "contains",
+      "context": "doc",
+      "confidence": "EXTRACTED",
+      "file": "RELEASING.md",
+      "line": 63
+    },
+    {
+      "source": "file:RELEASING.md",
+      "target": "doc:RELEASING.md:70:testing-on-main",
+      "relation": "contains",
+      "context": "doc",
+      "confidence": "EXTRACTED",
+      "file": "RELEASING.md",
+      "line": 70
+    },
+    {
+      "source": "file:RELEASING.md",
+      "target": "doc:RELEASING.md:82:rollback",
+      "relation": "contains",
+      "context": "doc",
+      "confidence": "EXTRACTED",
+      "file": "RELEASING.md",
+      "line": 82
+    },
+    {
+      "source": "file:RELEASING.md",
+      "target": "file:docs/TESTING.md",
+      "relation": "references",
+      "context": "doc",
+      "confidence": "EXTRACTED",
+      "file": "RELEASING.md",
+      "line": 80
+    },
+    {
+      "source": "file:SECURITY.md",
+      "target": "doc:SECURITY.md:15:scope",
+      "relation": "contains",
+      "context": "doc",
+      "confidence": "EXTRACTED",
+      "file": "SECURITY.md",
+      "line": 15
+    },
+    {
+      "source": "file:SECURITY.md",
+      "target": "doc:SECURITY.md:1:security-policy",
+      "relation": "contains",
+      "context": "doc",
+      "confidence": "EXTRACTED",
+      "file": "SECURITY.md",
+      "line": 1
+    },
+    {
+      "source": "file:SECURITY.md",
+      "target": "doc:SECURITY.md:3:supported-versions",
+      "relation": "contains",
+      "context": "doc",
+      "confidence": "EXTRACTED",
+      "file": "SECURITY.md",
+      "line": 3
+    },
+    {
+      "source": "file:SECURITY.md",
+      "target": "doc:SECURITY.md:7:reporting-a-vulnerability",
+      "relation": "contains",
+      "context": "doc",
+      "confidence": "EXTRACTED",
+      "file": "SECURITY.md",
+      "line": 7
     },
     {
       "source": "file:SKILL.md",
@@ -3645,6 +3770,15 @@
       "confidence": "EXTRACTED",
       "file": "docs/TESTING.md",
       "line": 84
+    },
+    {
+      "source": "file:graphify-out/memory/LESSONS.md",
+      "target": "lesson:10",
+      "relation": "contains",
+      "context": "memory",
+      "confidence": "EXTRACTED",
+      "file": "graphify-out/memory/LESSONS.md",
+      "line": 10
     },
     {
       "source": "file:graphify-out/memory/LESSONS.md",
@@ -3843,6 +3977,15 @@
       "confidence": "EXTRACTED",
       "file": "icm/05-reflection/CONTEXT.md",
       "line": 14
+    },
+    {
+      "source": "file:icm/05-reflection/CONTEXT.md",
+      "target": "doc:icm/05-reflection/CONTEXT.md:18:release-lessons",
+      "relation": "contains",
+      "context": "doc",
+      "confidence": "EXTRACTED",
+      "file": "icm/05-reflection/CONTEXT.md",
+      "line": 18
     },
     {
       "source": "file:icm/05-reflection/CONTEXT.md",
@@ -6444,6 +6587,15 @@
       "confidence": "EXTRACTED",
       "file": "tests/test_sqlite.py",
       "line": 41
+    },
+    {
+      "source": "lesson:10",
+      "target": "file:icm/05-reflection/CONTEXT.md",
+      "relation": "references",
+      "context": "memory",
+      "confidence": "EXTRACTED",
+      "file": "graphify-out/memory/LESSONS.md",
+      "line": 10
     },
     {
       "source": "lesson:4",
@@ -10118,518 +10270,25 @@
       "line": 44
     }
   ],
-  "communities": [
-    {
-      "id": "community-1",
-      "label": "tests",
-      "size": 195,
-      "members": [
-        "file:reports/performance_report.json",
-        "file:scripts/benchmark.py",
-        "file:scripts/load_test.py",
-        "file:src/mcp_sources/config.py",
-        "file:src/mcp_sources/errors.py",
-        "file:src/mcp_sources/retry.py",
-        "file:src/mcp_sources/server.py",
-        "file:src/mcp_sources/sources/github.py",
-        "file:src/mcp_sources/sources/notion.py",
-        "file:src/mcp_sources/sources/sqlite.py",
-        "file:tests/conftest.py",
-        "file:tests/integration/test_live.py",
-        "file:tests/test_github.py",
-        "file:tests/test_isolation.py",
-        "file:tests/test_load.py",
-        "file:tests/test_notion.py",
-        "file:tests/test_performance.py",
-        "file:tests/test_server.py",
-        "file:tests/test_sqlite.py",
-        "module:__future__",
-        "module:aiosqlite",
-        "module:argparse",
-        "module:asyncio",
-        "module:base64",
-        "module:contextlib",
-        "module:dataclasses",
-        "module:httpx",
-        "module:importlib.metadata",
-        "module:json",
-        "module:logging",
-        "module:mcp",
-        "module:mcp.server.mcpserver",
-        "module:mcp.server.mcpserver.exceptions",
-        "module:mcp.types",
-        "module:mcp_sources.config",
-        "module:mcp_sources.errors",
-        "module:mcp_sources.retry",
-        "module:mcp_sources.server",
-        "module:mcp_sources.sources",
-        "module:mcp_sources.sources.github",
-        "module:mcp_sources.sources.notion",
-        "module:mcp_sources.sources.sqlite",
-        "module:os",
-        "module:pathlib",
-        "module:pytest",
-        "module:re",
-        "module:respx",
-        "module:statistics",
-        "module:sys",
-        "module:tempfile",
-        "module:time",
-        "module:typing",
-        "symbol:scripts/benchmark.py:function:_pct",
-        "symbol:scripts/benchmark.py:function:_stat",
-        "symbol:scripts/benchmark.py:function:_write_markdown",
-        "symbol:scripts/benchmark.py:function:bench_github",
-        "symbol:scripts/benchmark.py:function:bench_mcp",
-        "symbol:scripts/benchmark.py:function:bench_sqlite",
-        "symbol:scripts/benchmark.py:function:bench_wrapper",
-        "symbol:scripts/benchmark.py:function:main",
-        "symbol:scripts/benchmark.py:function:noop",
-        "symbol:scripts/benchmark.py:function:run_all",
-        "symbol:scripts/load_test.py:function:_drive",
-        "symbol:scripts/load_test.py:function:_pct",
-        "symbol:scripts/load_test.py:function:_summarize",
-        "symbol:scripts/load_test.py:function:_write_markdown",
-        "symbol:scripts/load_test.py:function:call",
-        "symbol:scripts/load_test.py:function:call:111",
-        "symbol:scripts/load_test.py:function:call:145",
-        "symbol:scripts/load_test.py:function:call:196",
-        "symbol:scripts/load_test.py:function:main",
-        "symbol:scripts/load_test.py:function:one",
-        "symbol:scripts/load_test.py:function:run",
-        "symbol:scripts/load_test.py:function:run_github",
-        "symbol:scripts/load_test.py:function:run_mixed",
-        "symbol:scripts/load_test.py:function:run_notion",
-        "symbol:scripts/load_test.py:function:run_sqlite",
-        "symbol:src/mcp_sources/config.py:class:Settings",
-        "symbol:src/mcp_sources/config.py:function:_env_bool",
-        "symbol:src/mcp_sources/config.py:function:load_settings",
-        "symbol:src/mcp_sources/errors.py:class:SourceAuthError",
-        "symbol:src/mcp_sources/errors.py:class:SourceError",
-        "symbol:src/mcp_sources/errors.py:class:SourceUnavailable",
-        "symbol:src/mcp_sources/errors.py:function:__init__",
-        "symbol:src/mcp_sources/retry.py:function:request_with_retry",
-        "symbol:src/mcp_sources/server.py:function:_package_version",
-        "symbol:src/mcp_sources/server.py:function:_wrap",
-        "symbol:src/mcp_sources/server.py:function:build_server",
-        "symbol:src/mcp_sources/server.py:function:github_create_issue",
-        "symbol:src/mcp_sources/server.py:function:github_get_file",
-        "symbol:src/mcp_sources/server.py:function:github_list_issues",
-        "symbol:src/mcp_sources/server.py:function:github_list_repos",
-        "symbol:src/mcp_sources/server.py:function:lifespan",
-        "symbol:src/mcp_sources/server.py:function:main",
-        "symbol:src/mcp_sources/server.py:function:notion_create_page",
-        "symbol:src/mcp_sources/server.py:function:notion_get_page",
-        "symbol:src/mcp_sources/server.py:function:notion_search",
-        "symbol:src/mcp_sources/server.py:function:runner",
-        "symbol:src/mcp_sources/server.py:function:sources_status",
-        "symbol:src/mcp_sources/server.py:function:sqlite_execute",
-        "symbol:src/mcp_sources/server.py:function:sqlite_execute_ddl",
-        "symbol:src/mcp_sources/server.py:function:sqlite_list_tables",
-        "symbol:src/mcp_sources/server.py:function:sqlite_query",
-        "symbol:src/mcp_sources/sources/github.py:class:GitHubClient",
-        "symbol:src/mcp_sources/sources/github.py:function:__init__",
-        "symbol:src/mcp_sources/sources/github.py:function:_get",
-        "symbol:src/mcp_sources/sources/github.py:function:_raise_for_status",
-        "symbol:src/mcp_sources/sources/github.py:function:aclose",
-        "symbol:src/mcp_sources/sources/github.py:function:create_issue",
-        "symbol:src/mcp_sources/sources/github.py:function:get_file",
-        "symbol:src/mcp_sources/sources/github.py:function:github_create_issue",
-        "symbol:src/mcp_sources/sources/github.py:function:github_get_file",
-        "symbol:src/mcp_sources/sources/github.py:function:github_list_issues",
-        "symbol:src/mcp_sources/sources/github.py:function:github_list_repos",
-        "symbol:src/mcp_sources/sources/github.py:function:health",
-        "symbol:src/mcp_sources/sources/github.py:function:list_issues",
-        "symbol:src/mcp_sources/sources/github.py:function:list_repos",
-        "symbol:src/mcp_sources/sources/notion.py:class:NotionClient",
-        "symbol:src/mcp_sources/sources/notion.py:function:__init__",
-        "symbol:src/mcp_sources/sources/notion.py:function:_block_text",
-        "symbol:src/mcp_sources/sources/notion.py:function:_database_title_property",
-        "symbol:src/mcp_sources/sources/notion.py:function:_extract_title",
-        "symbol:src/mcp_sources/sources/notion.py:function:_raise_for_status",
-        "symbol:src/mcp_sources/sources/notion.py:function:_request",
-        "symbol:src/mcp_sources/sources/notion.py:function:_require_token",
-        "symbol:src/mcp_sources/sources/notion.py:function:_rich_text",
-        "symbol:src/mcp_sources/sources/notion.py:function:aclose",
-        "symbol:src/mcp_sources/sources/notion.py:function:create_page",
-        "symbol:src/mcp_sources/sources/notion.py:function:get_blocks",
-        "symbol:src/mcp_sources/sources/notion.py:function:get_page",
-        "symbol:src/mcp_sources/sources/notion.py:function:health",
-        "symbol:src/mcp_sources/sources/notion.py:function:notion_create_page",
-        "symbol:src/mcp_sources/sources/notion.py:function:notion_get_page",
-        "symbol:src/mcp_sources/sources/notion.py:function:notion_search",
-        "symbol:src/mcp_sources/sources/notion.py:function:search",
-        "symbol:src/mcp_sources/sources/sqlite.py:class:SQLiteClient",
-        "symbol:src/mcp_sources/sources/sqlite.py:function:__init__",
-        "symbol:src/mcp_sources/sources/sqlite.py:function:_connect",
-        "symbol:src/mcp_sources/sources/sqlite.py:function:execute",
-        "symbol:src/mcp_sources/sources/sqlite.py:function:health",
-        "symbol:src/mcp_sources/sources/sqlite.py:function:list_tables",
-        "symbol:src/mcp_sources/sources/sqlite.py:function:query",
-        "symbol:src/mcp_sources/sources/sqlite.py:function:sqlite_execute",
-        "symbol:src/mcp_sources/sources/sqlite.py:function:sqlite_execute_ddl",
-        "symbol:src/mcp_sources/sources/sqlite.py:function:sqlite_list_tables",
-        "symbol:src/mcp_sources/sources/sqlite.py:function:sqlite_query",
-        "symbol:tests/conftest.py:function:_load_dotenv",
-        "symbol:tests/conftest.py:function:settings",
-        "symbol:tests/integration/test_live.py:function:test_github_live_list_repos",
-        "symbol:tests/integration/test_live.py:function:test_isolation_live_notion_missing_while_github_works",
-        "symbol:tests/integration/test_live.py:function:test_notion_live_search",
-        "symbol:tests/integration/test_live.py:function:test_sqlite_live_roundtrip",
-        "symbol:tests/test_github.py:function:fake_get_file",
-        "symbol:tests/test_github.py:function:test_get_file_binary_returns_base64",
-        "symbol:tests/test_github.py:function:test_get_file_decodes_and_truncates",
-        "symbol:tests/test_github.py:function:test_list_repos",
-        "symbol:tests/test_github.py:function:test_list_repos_no_token_raises",
-        "symbol:tests/test_github.py:function:test_rate_limit_raises",
-        "symbol:tests/test_github.py:function:test_retries_transient_503",
-        "symbol:tests/test_isolation.py:function:boom",
-        "symbol:tests/test_isolation.py:function:gh_fail",
-        "symbol:tests/test_isolation.py:function:ok",
-        "symbol:tests/test_isolation.py:function:sql_ok",
-        "symbol:tests/test_isolation.py:function:test_other_sources_unaffected",
-        "symbol:tests/test_isolation.py:function:test_wrap_converts_source_error_to_tool_error",
-        "symbol:tests/test_isolation.py:function:test_wrap_passes_success",
-        "symbol:tests/test_load.py:function:one",
-        "symbol:tests/test_load.py:function:test_github_concurrent_mocked",
-        "symbol:tests/test_load.py:function:test_sqlite_concurrent_queries",
-        "symbol:tests/test_notion.py:function:handler",
-        "symbol:tests/test_notion.py:function:test_create_page_in_database_uses_database_parent",
-        "symbol:tests/test_notion.py:function:test_get_page_extracts_block_types",
-        "symbol:tests/test_notion.py:function:test_no_token_raises",
-        "symbol:tests/test_notion.py:function:test_search",
-        "symbol:tests/test_performance.py:function:_pct",
-        "symbol:tests/test_performance.py:function:_report",
-        "symbol:tests/test_performance.py:function:noop",
-        "symbol:tests/test_performance.py:function:test_mcp_tool_call_latency",
-        "symbol:tests/test_performance.py:function:test_mocked_github_tool_latency",
-        "symbol:tests/test_performance.py:function:test_sqlite_query_latency",
-        "symbol:tests/test_performance.py:function:test_wrapper_overhead",
-        "symbol:tests/test_server.py:function:test_ddl_tool_registered_when_enabled",
-        "symbol:tests/test_server.py:function:test_health_reports_sqlite",
-        "symbol:tests/test_server.py:function:test_lists_tools_and_annotations",
-        "symbol:tests/test_server.py:function:test_sqlite_end_to_end_via_mcp",
-        "symbol:tests/test_server.py:function:test_tool_error_is_returned_as_is_error",
-        "symbol:tests/test_sqlite.py:function:db_path",
-        "symbol:tests/test_sqlite.py:function:test_create_and_query",
-        "symbol:tests/test_sqlite.py:function:test_execute_ddl_tool_allows_ddl",
-        "symbol:tests/test_sqlite.py:function:test_execute_rejects_blocked_keyword",
-        "symbol:tests/test_sqlite.py:function:test_execute_rejects_ddl_by_default",
-        "symbol:tests/test_sqlite.py:function:test_execute_rowcount",
-        "symbol:tests/test_sqlite.py:function:test_health",
-        "symbol:tests/test_sqlite.py:function:test_multi_statement_blocked",
-        "symbol:tests/test_sqlite.py:function:test_query_rejects_non_select"
-      ]
-    },
-    {
-      "id": "community-2",
-      "label": "(root)",
-      "size": 15,
-      "members": [
-        "doc:README.md:116:known-limits",
-        "doc:README.md:11:architecture",
-        "doc:README.md:124:comparison-with-production-mcp-servers",
-        "doc:README.md:136:resume-summary",
-        "doc:README.md:1:mcp-sources",
-        "doc:README.md:32:tools",
-        "doc:README.md:62:auth-per-source",
-        "doc:README.md:64:github",
-        "doc:README.md:67:notion",
-        "doc:README.md:70:sqlite",
-        "doc:README.md:73:setup",
-        "doc:README.md:7:problem",
-        "doc:README.md:82:run",
-        "doc:README.md:92:testing",
-        "file:README.md"
-      ]
-    },
-    {
-      "id": "community-3",
-      "label": "(root) 2",
-      "size": 14,
-      "members": [
-        "doc:HARNESSES.md:108:guardrails-that-make-this-portable",
-        "doc:HARNESSES.md:117:tested-behavior",
-        "doc:HARNESSES.md:17:start-a-new-repository",
-        "doc:HARNESSES.md:1:using-icm-agent-memory-with-different-agent-harnesses",
-        "doc:HARNESSES.md:26:auto-detect-the-harness",
-        "doc:HARNESSES.md:43:claude-code",
-        "doc:HARNESSES.md:52:cursor",
-        "doc:HARNESSES.md:59:codex",
-        "doc:HARNESSES.md:66:gemini-cli",
-        "doc:HARNESSES.md:72:any-other-harness",
-        "doc:HARNESSES.md:7:quick-reference",
-        "doc:HARNESSES.md:80:self-contained-binary",
-        "doc:HARNESSES.md:92:commands-every-harness-can-use",
-        "file:HARNESSES.md"
-      ]
-    },
-    {
-      "id": "community-4",
-      "label": "(root) 3",
-      "size": 11,
-      "members": [
-        "doc:SKILL.md:109:built-in-graph-engine",
-        "doc:SKILL.md:121:cleanup",
-        "doc:SKILL.md:142:license",
-        "doc:SKILL.md:19:compatible-agents",
-        "doc:SKILL.md:1:icm-guide",
-        "doc:SKILL.md:31:commands",
-        "doc:SKILL.md:58:guardrails",
-        "doc:SKILL.md:67:usage",
-        "doc:SKILL.md:7:what-it-does",
-        "doc:SKILL.md:82:lesson-memory",
-        "file:SKILL.md"
-      ]
-    },
-    {
-      "id": "community-5",
-      "label": "docs",
-      "size": 10,
-      "members": [
-        "doc:docs/TESTING.md:113:reports",
-        "doc:docs/TESTING.md:121:ci",
-        "doc:docs/TESTING.md:127:how-to-add-a-test",
-        "doc:docs/TESTING.md:16:unit-tests",
-        "doc:docs/TESTING.md:1:testing-guide",
-        "doc:docs/TESTING.md:28:integration-tests",
-        "doc:docs/TESTING.md:55:performance-tests",
-        "doc:docs/TESTING.md:5:test-levels",
-        "doc:docs/TESTING.md:84:load-tests",
-        "file:docs/TESTING.md"
-      ]
-    },
-    {
-      "id": "community-6",
-      "label": "tests/integration",
-      "size": 9,
-      "members": [
-        "file:tests/integration/test_stdio_e2e.py",
-        "symbol:tests/integration/test_stdio_e2e.py:function:_server_params",
-        "symbol:tests/integration/test_stdio_e2e.py:function:_text",
-        "symbol:tests/integration/test_stdio_e2e.py:function:test_stdio_github_get_file",
-        "symbol:tests/integration/test_stdio_e2e.py:function:test_stdio_github_list_repos",
-        "symbol:tests/integration/test_stdio_e2e.py:function:test_stdio_isolation_when_notion_is_down",
-        "symbol:tests/integration/test_stdio_e2e.py:function:test_stdio_notion_search_and_get",
-        "symbol:tests/integration/test_stdio_e2e.py:function:test_stdio_sources_status",
-        "symbol:tests/integration/test_stdio_e2e.py:function:test_stdio_sqlite_e2e"
-      ]
-    },
-    {
-      "id": "community-7",
-      "label": "graphify-out/memory",
-      "size": 8,
-      "members": [
-        "doc:icm/04-testing/CONTEXT.md:13:test-files",
-        "doc:icm/04-testing/CONTEXT.md:1:testing",
-        "doc:icm/04-testing/CONTEXT.md:3:test-strategy",
-        "file:graphify-out/memory/LESSONS.md",
-        "file:icm/04-testing/CONTEXT.md",
-        "lesson:6",
-        "lesson:7",
-        "lesson:9"
-      ]
-    },
-    {
-      "id": "community-8",
-      "label": "(root) 4",
-      "size": 7,
-      "members": [
-        "doc:ICM_RULES.md:1:icm-agent-memory-canonical-agent-rules",
-        "doc:ICM_RULES.md:35:guardrails",
-        "doc:ICM_RULES.md:46:icm-stages",
-        "doc:ICM_RULES.md:54:design-limits-and-current-behavior",
-        "doc:ICM_RULES.md:5:commands",
-        "doc:ICM_RULES.md:67:files",
-        "file:ICM_RULES.md"
-      ]
-    },
-    {
-      "id": "community-9",
-      "label": "icm/03-implementation",
-      "size": 7,
-      "members": [
-        "doc:icm/03-implementation/CONTEXT.md:13:workflow",
-        "doc:icm/03-implementation/CONTEXT.md:1:implementation",
-        "doc:icm/03-implementation/CONTEXT.md:3:code-structure",
-        "doc:icm/03-implementation/CONTEXT.md:8:starting-points",
-        "file:icm/03-implementation/CONTEXT.md",
-        "lesson:5",
-        "lesson:8"
-      ]
-    },
-    {
-      "id": "community-10",
-      "label": "icm/01-problem",
-      "size": 6,
-      "members": [
-        "doc:icm/01-problem/CONTEXT.md:13:starting-point",
-        "doc:icm/01-problem/CONTEXT.md:1:problem",
-        "doc:icm/01-problem/CONTEXT.md:3:goal",
-        "doc:icm/01-problem/CONTEXT.md:6:constraints",
-        "file:icm/01-problem/CONTEXT.md",
-        "lesson:4"
-      ]
-    },
-    {
-      "id": "community-11",
-      "label": "icm/02-planning",
-      "size": 5,
-      "members": [
-        "doc:icm/02-planning/CONTEXT.md:14:trade-offs",
-        "doc:icm/02-planning/CONTEXT.md:1:planning",
-        "doc:icm/02-planning/CONTEXT.md:3:approach",
-        "doc:icm/02-planning/CONTEXT.md:6:steps",
-        "file:icm/02-planning/CONTEXT.md"
-      ]
-    },
-    {
-      "id": "community-12",
-      "label": "icm/05-reflection",
-      "size": 5,
-      "members": [
-        "doc:icm/05-reflection/CONTEXT.md:14:lessons-learned",
-        "doc:icm/05-reflection/CONTEXT.md:1:reflection",
-        "doc:icm/05-reflection/CONTEXT.md:3:what-worked",
-        "doc:icm/05-reflection/CONTEXT.md:8:improvements",
-        "file:icm/05-reflection/CONTEXT.md"
-      ]
-    },
-    {
-      "id": "community-13",
-      "label": ".cursor/rules",
-      "size": 4,
-      "members": [
-        "doc:.cursor/rules/icm-agent-memory.mdc:10:commands",
-        "doc:.cursor/rules/icm-agent-memory.mdc:25:guardrails",
-        "doc:.cursor/rules/icm-agent-memory.mdc:6:icm-agent-memory",
-        "file:.cursor/rules/icm-agent-memory.mdc"
-      ]
-    },
-    {
-      "id": "community-14",
-      "label": "(root) 5",
-      "size": 4,
-      "members": [
-        "doc:CLAUDE.md:17:skill",
-        "doc:CLAUDE.md:1:icm-agent-memory",
-        "doc:CLAUDE.md:5:rules",
-        "file:CLAUDE.md"
-      ]
-    },
-    {
-      "id": "community-15",
-      "label": "(root) 6",
-      "size": 2,
-      "members": [
-        "doc:AGENTS.md:1:icm-agent-memory---agent-instructions",
-        "file:AGENTS.md"
-      ]
-    },
-    {
-      "id": "community-16",
-      "label": "(root) 7",
-      "size": 2,
-      "members": [
-        "doc:GEMINI.md:1:icm-agent-memory",
-        "file:GEMINI.md"
-      ]
-    },
-    {
-      "id": "community-17",
-      "label": "reports",
-      "size": 2,
-      "members": [
-        "doc:reports/load_report.md:1:load-test-report",
-        "file:reports/load_report.md"
-      ]
-    },
-    {
-      "id": "community-18",
-      "label": "reports 2",
-      "size": 2,
-      "members": [
-        "doc:reports/performance_report.md:1:performance-report",
-        "file:reports/performance_report.md"
-      ]
-    },
-    {
-      "id": "community-19",
-      "label": "(root) 8",
-      "size": 2,
-      "members": [
-        "file:pyproject.toml",
-        "module:="
-      ]
-    },
-    {
-      "id": "community-20",
-      "label": ".github/workflows",
-      "size": 1,
-      "members": [
-        "file:.github/workflows/ci.yml"
-      ]
-    },
-    {
-      "id": "community-21",
-      "label": "(root) 9",
-      "size": 1,
-      "members": [
-        "file:Makefile"
-      ]
-    },
-    {
-      "id": "community-22",
-      "label": "icm",
-      "size": 1,
-      "members": [
-        "file:icm/auto.json"
-      ]
-    },
-    {
-      "id": "community-23",
-      "label": "reports 3",
-      "size": 1,
-      "members": [
-        "file:reports/load_report.json"
-      ]
-    },
-    {
-      "id": "community-24",
-      "label": "src/mcp_sources",
-      "size": 1,
-      "members": [
-        "file:src/mcp_sources/__init__.py"
-      ]
-    },
-    {
-      "id": "community-25",
-      "label": "src/mcp_sources/sources",
-      "size": 1,
-      "members": [
-        "file:src/mcp_sources/sources/__init__.py"
-      ]
-    }
-  ],
   "stats": {
-    "files": 44,
-    "nodes": 316,
-    "edges": 780,
-    "communities": 25,
+    "files": 48,
+    "nodes": 339,
+    "edges": 809,
+    "communities": 0,
     "languages": {
       "json": 3,
-      "markdown": 104,
+      "markdown": 125,
       "module": 34,
       "python": 172,
-      "text": 1,
+      "text": 2,
       "toml": 1,
-      "yaml": 1
+      "yaml": 2
     },
     "relations": {
       "calls": 406,
-      "contains": 238,
+      "contains": 257,
       "imports": 129,
-      "references": 7
+      "references": 17
     }
   }
 }

@@ -1,9 +1,9 @@
 ---
-description: icm-agent-memory plain-file memory, built-in graph, and cleanup rules
+description: mcp-sources plain-file memory, built-in graph, and cleanup rules
 alwaysApply: true
 ---
 
-# icm-agent-memory
+# mcp-sources
 
 This project keeps agent memory in plain files. Follow `ICM_RULES.md`. It is the single source of truth.
 
