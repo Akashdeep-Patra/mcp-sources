@@ -1,4 +1,4 @@
-# Using icm-agent-memory with different agent harnesses
+# Using mcp-sources with different agent harnesses
 
 Canonical agent rules live in `ICM_RULES.md`.
 
@@ -9,7 +9,7 @@ This repo keeps memory in plain files and runs through the single `icm` Go binar
 | Harness | Auto-read file | Connect command | Manual fallback |
 |---------|----------------|-----------------|-----------------|
 | Claude Code | `CLAUDE.md`, `~/.claude/skills/icm-guide/SKILL.md` | `icm connect claude` | Paste `AGENTS.md` into project instructions |
-| Cursor | `.cursor/rules/icm-agent-memory.mdc`, `AGENTS.md` | `icm connect cursor` | Add the rule in Cursor Settings → Rules |
+| Cursor | `.cursor/rules/mcp-sources.mdc`, `AGENTS.md` | `icm connect cursor` | Add the rule in Cursor Settings → Rules |
 | Codex | `AGENTS.md` | `icm connect codex` | Paste `AGENTS.md` into custom instructions |
 | Gemini CLI | `GEMINI.md` | `icm connect gemini` | Add `GEMINI.md` as a context file |
 | Any other harness | `AGENTS.md` (if it reads it) | `icm connect agents` | Give the agent the prompt below |
@@ -51,7 +51,7 @@ During `icm init`, the skill is copied only if `~/.claude` already exists. Run `
 
 ## Cursor
 
-1. Open the repo in Cursor. Cursor reads `.cursor/rules/icm-agent-memory.mdc` automatically because the rule has `alwaysApply: true`.
+1. Open the repo in Cursor. Cursor reads `.cursor/rules/mcp-sources.mdc` automatically because the rule has `alwaysApply: true`.
 2. Run `icm connect cursor` to confirm the rule file and `AGENTS.md` are in place.
 3. In Cursor's terminal or agent, use `icm session`, `icm remember`, `icm clean`, and `icm guide`.
 4. Manual connection: open Cursor Settings → Rules, add a project rule, and paste the content of `AGENTS.md`.

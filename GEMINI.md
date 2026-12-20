@@ -1,4 +1,4 @@
-# icm-agent-memory
+# mcp-sources
 
 Follow `ICM_RULES.md`. It is the single source of truth. `AGENTS.md` and `SKILL.md` point to it.
 
@@ -9,6 +9,17 @@ Follow `ICM_RULES.md`. It is the single source of truth. `AGENTS.md` and `SKILL.
 - Build the graph with `icm graph update .`; explore `graphify-out/graph.html` or use `icm graph query`
 - Never delete `icm/`, `graphify-out/memory/LESSONS.md`, or `graphify-out/graph.json`.
 - Do not edit shell profiles or global config.
-- No network or API keys are needed. The graph engine is built into the binary.
+- No network or API keys are needed for ICM commands. The graph engine is built into the binary.
+
+## Project commands
+
+- Unit tests: `make test-short`
+- Live tests: `make test-integration` (needs tokens in `.env`)
+- Performance and load: `make test-performance`, `make test-load`
+- Lint: `make lint`
+- Coverage: `make coverage`
+- Tests: `docs/TESTING.md`
+- Releases: `RELEASING.md`
+- Security: `SECURITY.md`
 
 Full guardrails are in `AGENTS.md`. Setup details are in `HARNESSES.md`.

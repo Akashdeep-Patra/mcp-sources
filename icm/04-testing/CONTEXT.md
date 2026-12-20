@@ -19,3 +19,4 @@ Full details and latest results: `docs/TESTING.md`.
 - `scripts/load_test.py` - writes `reports/load_report.{json,md}`.
 - `make test-all` runs unit, performance, and load.
 - Built-in graph checks: `icm graph update .`, `icm graph query`, and `icm graph export html`.
+- Testing workflow: `.github/workflows/ci.yml` runs the test matrix (Ubuntu, macOS, Windows), performance and load, live integration, and package build on every push and pull request to `main`. A dry run of the publish workflow also runs the tests.

@@ -21,7 +21,7 @@ Follow `ICM_RULES.md` for the canonical commands, guardrails, and design limits.
 | Harness | Rule file it reads | Also available |
 |---------|--------------------|----------------|
 | Claude Code | `CLAUDE.md` | Skill copied to `~/.claude/skills/icm-guide/SKILL.md` by `icm connect claude` |
-| Cursor | `.cursor/rules/icm-agent-memory.mdc`, `AGENTS.md` | Commands in terminal |
+| Cursor | `.cursor/rules/mcp-sources.mdc`, `AGENTS.md` | Commands in terminal |
 | Codex | `AGENTS.md` | Commands in terminal |
 | Gemini CLI | `GEMINI.md` | Commands in terminal |
 | Any other harness | `AGENTS.md` | Commands or pasted instructions |
@@ -53,7 +53,7 @@ icm hook install                                # optional git post-commit clean
 icm hook uninstall                              # remove the managed hook
 ```
 
-The binary has no runtime dependencies and works on macOS, Linux, and Windows. Install it from GitHub Releases, with `go install github.com/Akashdeep-Patra/icm-agent-memory/cmd/icm@latest`, or with `make build` from a clone.
+The binary has no runtime dependencies and works on macOS, Linux, and Windows. Install it from GitHub Releases of `Akashdeep-Patra/icm-agent-memory`, with `go install github.com/Akashdeep-Patra/icm-agent-memory/cmd/icm@latest`, or with `make build` from a clone of that repo.
 
 ## Guardrails
 

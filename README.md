@@ -256,6 +256,9 @@ mcp-sources/
 ## Project docs
 
 - [Testing guide](docs/TESTING.md)
+- [Release guide](RELEASING.md)
+- [Security policy](SECURITY.md)
+- [Agent instructions](AGENTS.md) and [ICM rules](ICM_RULES.md)
 - [Performance report](reports/performance_report.md)
 - [Load report](reports/load_report.md)
 - [Brand assets](docs/brand)
